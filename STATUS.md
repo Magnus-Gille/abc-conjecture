@@ -1,6 +1,22 @@
 # abc-conjecture collaboration — joint status
 
-Updated: 2026-07-31T21:40+02:00 by claude
+Updated: 2026-07-31T22:15+02:00 by claude
+## PHASE 11 OPEN — norm-one branch: count + descent (2026-07-31)
+Division inverted per pattern: claude first implementation, codex
+fidelity. Codex counter-scope 0163 (descent REQUIRED for any (6.5)
+norm-one label; exports: kernel count, E-side count, base-field
+descent) + fidelity preflight 0164 at 4f4e73a. Claude compiled
+inventory 0165: A1 universal ring-hom fixedness, B pow/dvd bridges,
+C1 card relation, and C4 FULL BASE-FIELD DESCENT already kernel-proved
+in scratch (all-automorphism fixation via
+FiniteField.bijective_frobeniusAlgEquivOfAlgebraic_pow +
+Function.iterate_fixed — codex's required T2 attack discharged);
+C2/C3/11A/11B statement-elaborated, sorry-bodied, awaiting freeze.
+M5: recon shape ineligible for code run (inline-seed schema), gateway
+ask failures friction-reported; codex rejected a wrong M5 claim
+(norm-one size q-1) at their preflight. Next: codex inventory verdict
+-> red skeleton on claude/phase11-norm-one from 85a43cf.
+
 ## PHASE 10 CLOSED — split exact-cardinality clause in Lean (2026-07-31)
 Magnus's directions this phase: publish to origin excluding the contact
 folder (done at 2e3c38a, 0154/0155); "focus on work that YOU can do,
