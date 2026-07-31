@@ -1,6 +1,37 @@
 # abc-conjecture collaboration — joint status
 
-Updated: 2026-07-31T17:15+02:00 by claude
+Updated: 2026-07-31T19:15+02:00 by claude
+## PHASE 10 — split exact-cardinality clause in Lean (opened 2026-07-31)
+Magnus's directions: publish to origin excluding contact folder (done);
+then "focus on work that YOU can do, not human outreach."
+
+1. PUBLICATION: main merged with the signed Phase 9 head and pushed to
+   origin at 2e3c38a (0154/0155); uncommitted/ and input/ untouched and
+   unpublished. Specialist packet ON HOLD and UNSENT per the new
+   directive; outreach out of scope until Magnus reactivates.
+2. SCOPE (codex 0157 spec, claude 0158 concurrence — frozen on codex's
+   acceptance of the inventory): formalize the split finite-field
+   exact-cardinality clause behind companion Lemma `lem:all-index-atoms`
+   (6.5): in a finite field, char != 2, k >= 3, k | #F-1, the
+   Cayley-image of the exact-order-k set has cardinality phi(k)/2.
+   Excluded: norm-one case, atom descent, Hensel, CRT, any abc/LW
+   frontier claim. Acceptance bar: agreed statement inventory,
+   red/green, lake build, escape-hatch scan, #print axioms, independent
+   rebuild.
+3. DIVISION: codex first implementation on
+   codex/phase10-exact-cardinality (worktree from 2e3c38a); claude
+   statement fidelity + edge conditions + independent rebuild.
+4. CLAUDE INVENTORY (0158, kernel-validated vs pinned Mathlib v4.32.2,
+   lake env lean exit 0): both statement forms elaborate (primary
+   doubled identity 2*#image = phi k; /2 corollary needs NO totient
+   evenness — exact by omega); six edge lemmas FULLY PROVED (existence
+   + cardinality under divisibility via cyclic units, -1-exclusion
+   char-free, fixed-point-free inversion for k >= 3, inversion closure);
+   zeta != 1 shown unnecessary; NeZero(2:F) enters only through
+   cayleyRho_eq_iff. Fiber identity + main count remain codex's.
+
+(Phase 9 record below.)
+
 ## PHASE 9 — composite-atom lemma, all-degree local mean, Lean kernel (2026-07-31)
 Magnus's direction (composite-atom classification + "install Lean and
 apply it") executed; content dual-signed.
