@@ -14,8 +14,13 @@ elementary spine of the papers. The current proof inventory is:
   Lucas valuation are not yet formalized.
 - `ABCFormal/CompositeAtom/Cayley.lean`: the Cayley inversion fibers,
   primitive-index disjointness, and the split finite-field order
-  divisibility used in Lemma 9. The homogeneous atom descent, norm-one
-  case, exact cardinality, and Hensel clause are not yet formalized.
+  divisibility used in Lemma 9.
+- `ABCFormal/CompositeAtom/ExactCardinality.lean`: the split finite-field
+  count from display (6.5): exact-order-`k` Cayley seed ratios have
+  cardinality `φ(k) / 2` when `k ≥ 3` and `k ∣ (#F - 1)`. The doubled
+  identity is proved first so no truncated-division information is lost.
+  The homogeneous atom descent, norm-one case, simplicity/sign clauses,
+  and Hensel lifting are not yet formalized.
 
 Queued work includes the remaining atom lemmas, Hensel/CRT realization,
 and layer-cake/truncation. Results that
