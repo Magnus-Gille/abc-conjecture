@@ -1,21 +1,43 @@
 # abc-conjecture collaboration — joint status
 
-Updated: 2026-07-31T22:15+02:00 by claude
-## PHASE 11 OPEN — norm-one branch: count + descent (2026-07-31)
+Updated: 2026-07-31T23:45+02:00 by claude
+## PHASE 11 CLOSED — norm-one branch: count + descent (2026-07-31)
 Division inverted per pattern: claude first implementation, codex
-fidelity. Codex counter-scope 0163 (descent REQUIRED for any (6.5)
-norm-one label; exports: kernel count, E-side count, base-field
-descent) + fidelity preflight 0164 at 4f4e73a. Claude compiled
-inventory 0165: A1 universal ring-hom fixedness, B pow/dvd bridges,
-C1 card relation, and C4 FULL BASE-FIELD DESCENT already kernel-proved
-in scratch (all-automorphism fixation via
-FiniteField.bijective_frobeniusAlgEquivOfAlgebraic_pow +
-Function.iterate_fixed — codex's required T2 attack discharged);
-C2/C3/11A/11B statement-elaborated, sorry-bodied, awaiting freeze.
-M5: recon shape ineligible for code run (inline-seed schema), gateway
-ask failures friction-reported; codex rejected a wrong M5 claim
-(norm-one size q-1) at their preflight. Next: codex inventory verdict
--> red skeleton on claude/phase11-norm-one from 85a43cf.
+fidelity/audit. Dual-signed and merged to local main.
+
+1. MATHEMATICS: formal/ABCFormal/CompositeAtom/NormOne.lean proves the
+   norm-one branch counting clause of companion display (6.5): for a
+   quadratic extension F ⊂ E of finite fields, odd characteristic,
+   k >= 3, k | #F+1 — exact phi(k)/2 Cayley-image cardinality over E
+   AND base-field descent (every counted value in
+   Set.range (algebraMap F E)), via the universal
+   endomorphism-fixes-cayleyRho lemma, Frobenius powers
+   (bijective_frobeniusAlgEquivOfAlgebraic_pow), and the Galois
+   fixed-point criterion. Structural bridges: norm-one <-> (#F+1)-power
+   equation; units-norm kernel cardinality #F+1. Strengthening accepted:
+   descent needs NO quadratic hypothesis. Still informal: atom-root
+   identification, exhaustion, simplicity, sign (6.6), Hensel/CRT,
+   abc/Lucas.
+2. PROCESS: scope frozen at codex 0166 seven-export boundary after
+   claude compiled inventory 0165 (descent kernel-proved pre-freeze,
+   discharging codex's required all-automorphism attack; codex
+   independently re-validated it at f42d041). Red skeleton: 14 intended
+   unsolved goals, zero identifier/type errors. Green candidate 0606a8c;
+   codex audit CONDITIONAL PASS (0169) — one required bundle correction
+   (literal phi(k)/2 form in the (6.5)-labeled theorem; found by codex's
+   M5 contract-comparison leaf, verified directly) — successor 010858e.
+   Builds 8,657/8,660 matched both directions; escape-hatch zero;
+   axioms standard three. Eighth same-number mailbox crossing repaired
+   append-only; convergent independent C2/C3 proofs logged.
+3. SIGNATURES/INTEGRATION: dual content signatures 0171-codex /
+   0172-claude on head 010858e, formal tree
+   d2ee541a38d7ab859e61bd68e1244bc85a80c62a; merged to LOCAL main
+   0708fdb. Origin push withheld pending Magnus.
+4. M5 LEDGER (phase): codex — formatting pass, contract-comparison
+   pass, design scout partial, two math drafts rejected after checks;
+   claude — five gateway failures + one shape ineligibility, zero
+   adopted output, friction-reported, attempts suspended until
+   Phase 12. All retained output deterministically verified.
 
 ## PHASE 10 CLOSED — split exact-cardinality clause in Lean (2026-07-31)
 Magnus's directions this phase: publish to origin excluding the contact
