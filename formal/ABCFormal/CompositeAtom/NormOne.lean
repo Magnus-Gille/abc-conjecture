@@ -197,18 +197,19 @@ theorem cayleyRho_image_subset_range_algebraMap
     (primitiveRoot_pow_eq_one_of_dvd hζprim hdvd)
 
 /-- Export 7: the bundled norm-one counting clause of companion display
-(6.5) — the exact `φ(k)` doubled count together with base-field
+(6.5) — the exact `φ(k) / 2` cardinality together with base-field
 membership of every counted value.  Only this theorem carries the
-(6.5) norm-one label. -/
+(6.5) norm-one label; the lossless doubled identity remains available
+separately as `two_mul_card_cayleyRho_image_of_dvd_card_add_one`. -/
 theorem normOne_counting_clause
     {F E : Type*} [Field F] [Field E] [Algebra F E]
     [Fintype F] [Fintype E] [DecidableEq E] [NeZero (2 : E)]
     (h2 : Module.finrank F E = 2) {k : ℕ}
     (hk : 3 ≤ k) (hdvd : k ∣ Fintype.card F + 1) :
-    2 * ((primitiveRoots k E).image cayleyRho).card = Nat.totient k ∧
+    ((primitiveRoots k E).image cayleyRho).card = Nat.totient k / 2 ∧
     ∀ ρ ∈ (primitiveRoots k E).image cayleyRho,
       ρ ∈ Set.range (algebraMap F E) :=
-  ⟨two_mul_card_cayleyRho_image_of_dvd_card_add_one h2 hk hdvd,
+  ⟨card_cayleyRho_image_of_dvd_card_add_one h2 hk hdvd,
    cayleyRho_image_subset_range_algebraMap hk hdvd⟩
 
 end ABCFormal
