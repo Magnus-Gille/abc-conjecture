@@ -3,8 +3,9 @@ The split finite-field exact-cardinality clause behind Lemma 9 of the
 companion note.
 
 This file counts Cayley seed ratios coming from primitive roots in the
-base finite field. It proves the split branch of display (6.5) in the
-companion note, mildly generalized from a prime field to any finite field.
+base finite field. It proves the counting clause of the split branch of
+display (6.5) in the companion note, mildly generalized from a prime field
+to any finite field.
 
 It does not identify the counted values as roots of the homogeneous atom,
 handle the norm-one branch, prove simplicity or the sign clause (6.6), or
