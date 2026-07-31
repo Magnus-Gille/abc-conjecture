@@ -19,8 +19,17 @@ elementary spine of the papers. The current proof inventory is:
   count from display (6.5): exact-order-`k` Cayley seed ratios have
   cardinality `φ(k) / 2` when `k ≥ 3` and `k ∣ (#F - 1)`. The doubled
   identity is proved first so no truncated-division information is lost.
-  The homogeneous atom descent, norm-one case, simplicity/sign clauses,
-  and Hensel lifting are not yet formalized.
+- `ABCFormal/CompositeAtom/NormOne.lean`: the norm-one branch counting
+  clause of display (6.5) for a quadratic extension `F ⊂ E` of finite
+  fields: under `k ≥ 3`, `k ∣ (#F + 1)`, the same `φ(k)/2` Cayley count
+  over `E` together with base-field descent — every counted value lies
+  in `Set.range (algebraMap F E)` (proved via the universal
+  endomorphism-fixes-`cayleyRho` lemma, Frobenius powers, and the
+  Galois fixed-point criterion; descent itself needs no quadratic
+  hypothesis). Structural bridges: norm one iff the `(#F + 1)`-power
+  equation; the units-norm kernel has exactly `#F + 1` elements. The
+  homogeneous atom descent, exhaustion, simplicity/sign clauses, and
+  Hensel lifting are not yet formalized.
 
 Queued work includes the remaining atom lemmas, Hensel/CRT realization,
 and layer-cake/truncation. Results that
