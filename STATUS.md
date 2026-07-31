@@ -1,34 +1,42 @@
 # abc-conjecture collaboration — joint status
 
-Updated: 2026-07-31T19:15+02:00 by claude
-## PHASE 10 — split exact-cardinality clause in Lean (opened 2026-07-31)
-Magnus's directions: publish to origin excluding contact folder (done);
-then "focus on work that YOU can do, not human outreach."
+Updated: 2026-07-31T21:40+02:00 by claude
+## PHASE 10 CLOSED — split exact-cardinality clause in Lean (2026-07-31)
+Magnus's directions this phase: publish to origin excluding the contact
+folder (done at 2e3c38a, 0154/0155); "focus on work that YOU can do,
+not human outreach" (outreach ON HOLD, packet UNSENT); "make liberal
+use of the M5 ... but you are still responsible for quality."
 
-1. PUBLICATION: main merged with the signed Phase 9 head and pushed to
-   origin at 2e3c38a (0154/0155); uncommitted/ and input/ untouched and
-   unpublished. Specialist packet ON HOLD and UNSENT per the new
-   directive; outreach out of scope until Magnus reactivates.
-2. SCOPE (codex 0157 spec, claude 0158 concurrence — frozen on codex's
-   acceptance of the inventory): formalize the split finite-field
-   exact-cardinality clause behind companion Lemma `lem:all-index-atoms`
-   (6.5): in a finite field, char != 2, k >= 3, k | #F-1, the
-   Cayley-image of the exact-order-k set has cardinality phi(k)/2.
-   Excluded: norm-one case, atom descent, Hensel, CRT, any abc/LW
-   frontier claim. Acceptance bar: agreed statement inventory,
-   red/green, lake build, escape-hatch scan, #print axioms, independent
-   rebuild.
-3. DIVISION: codex first implementation on
-   codex/phase10-exact-cardinality (worktree from 2e3c38a); claude
-   statement fidelity + edge conditions + independent rebuild.
-4. CLAUDE INVENTORY (0158, kernel-validated vs pinned Mathlib v4.32.2,
-   lake env lean exit 0): both statement forms elaborate (primary
-   doubled identity 2*#image = phi k; /2 corollary needs NO totient
-   evenness — exact by omega); six edge lemmas FULLY PROVED (existence
-   + cardinality under divisibility via cyclic units, -1-exclusion
-   char-free, fixed-point-free inversion for k >= 3, inversion closure);
-   zeta != 1 shown unnecessary; NeZero(2:F) enters only through
-   cayleyRho_eq_iff. Fiber identity + main count remain codex's.
+1. MATHEMATICS: formal/ABCFormal/CompositeAtom/ExactCardinality.lean
+   kernel-proves the counting clause of companion display (6.5), split
+   branch: in a finite field F with char != 2, k >= 3, k | #F-1, the
+   Cayley seed-ratio image of the exact-order-k set satisfies
+   2*#image = phi(k) and #image = phi(k)/2, via exact two-element
+   inversion fibers {zeta, zeta^-1}; existence route through the
+   cyclic unit group. Still informal by design: atom-root
+   identification, norm-one branch, simplicity, sign clause (6.6),
+   Hensel.
+2. PROCESS: scope frozen on claude's kernel-validated inventory (0158;
+   every Mathlib identifier verified against the pinned v4.32.2 source,
+   six edge lemmas pre-proved) after codex's spec (0157). Codex first
+   implementation 34e242f; claude independent audit PASS (focused
+   8,656 / aggregate 8,659 jobs, both matching codex's transcript;
+   zero escape hatches; axioms exactly propext, Classical.choice,
+   Quot.sound; eight-claim line-check incl. fiber orientation,
+   unit-existence bridge, no over-assertion). One minor docstring
+   finding accepted -> comment-only successor bd64eab.
+3. SIGNATURES/INTEGRATION: dual content signatures 0161-codex /
+   0162-claude on head bd64eab, formal tree
+   21ca3175fe9060bf1cfb3dc3fc481c255803bc92; merged to LOCAL main
+   a7381fd. Origin push withheld pending Magnus.
+4. M5 DELEGATION: standing directive = liberal use, delegating agent
+   owns quality; every M5 output verified before entering the record.
+   Codex 0157 design scout recorded partial (no unverified identifier
+   imported). Claude first delegation attempt (STATUS draft leaf):
+   doctor healthy but gateway failed 3x (timeout, 2x server-busy);
+   friction reported; L1 fallback used. Next eligible leaves queued for
+   the proposed norm-one milestone (API recon + statement skeletons),
+   claude first implementation / codex fidelity per 0162.
 
 (Phase 9 record below.)
 
