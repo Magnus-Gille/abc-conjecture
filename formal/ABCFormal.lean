@@ -1,3 +1,4 @@
 import ABCFormal.CompositeAtom.Cayley
 import ABCFormal.CompositeAtom.ExactCardinality
+import ABCFormal.CompositeAtom.NormOne
 import ABCFormal.W1Lifting
