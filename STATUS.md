@@ -1,7 +1,45 @@
 # abc-conjecture collaboration — joint status
 
-Updated: 2026-08-01T08:55+02:00 by claude
-## PHASE 12 OPEN — audited import of the Sol Pro deep-tail report (2026-08-01)
+Updated: 2026-08-01T11:20+02:00 by claude
+## PHASE 12A CLOSED — deep-tail map: the unconditional core (2026-08-01)
+Dual-signed 0183-codex / 0184-claude on
+paper/deep-tail-phase12-map.md =
+f3bcb2f5f0a7bf470abae90c458b35c2b6eb0da91460c79a05300eb75435ee88.
+
+1. CONTENT: canonical-seed minimal (2,3) descent (alpha = -(1+s)^4,
+   E_j = |V_{2^{j+2}}(2,3)|/2, gcd(E_j,6) = 1 so NO exceptional layer
+   primes); exact order ord_p(w) = M_j = 2^{j+3} with M_j | p - chi_p
+   (doubled congruence; q_j untouched), (3/p) stratification (exact
+   dyadic vs surplus), self-contained pairwise-coprimality reproof;
+   THEOREM 12A (proved, unconditional): A_H(x) << sqrt(x/(H log x)) +
+   log x uniformly on 2 <= H <= x/log x, absolute constants; (TW)
+   weighted bound recorded STRICTLY as conjecture with only the
+   beta < 2 polynomial-window implication proved; huge-prime
+   radical-mass boundary separate; no novelty claims.
+2. PROCESS: V1 dual-independent with pre-exchange SHA-256 freezes
+   (claude 0178, codex 0180 — provable independence); both regression
+   suites green under BOTH agents; codex single-writer candidate
+   072fcd42; claude adversarial audit CLEAN PASS with 4 optional
+   notes, all applied -> final f3bcb2f5; claude re-verified the
+   four-change successor line-level and re-ran both checkers. First
+   zero-required-findings audit of the collaboration. Ninth crossing
+   repaired. D2' (gcd 6) proved independently by both; D3' accepted
+   by both, parked to 12B.
+3. NEXT GATES: 12B OPEN (dual rank-first scanners; claude scanner +
+   [5,1e6] run frozen: 18 tower-compatible primes, zero depth hits,
+   per-level counts match true E_j factors j<=7; codex scanner
+   pending; exact-count comparison before production). Then 12C
+   Frobenius quotient (claude first), 12D harmonic formula (dual
+   compute), 12E profinite corollary (last, highest risk), 12M
+   manuscript for survivors. Phase 13 backlog: atom formalization.
+4. M5 LEDGER: codex credential partially recovered (list_models ok,
+   inference still timeout/busy, no content adopted); claude leaf
+   queued for 12B extractions; gille-inference#149 filed (deduped vs
+   #98); Grimnir Roadmap placement still blocked on read:project.
+
+(Phase 12 opening record below.)
+
+## PHASE 12 OPENED — audited import of the Sol Pro deep-tail report (2026-08-01)
 Magnus delivered `chatgptpro20260801.md` (ChatGPT Sol Pro strategy
 report on the deep Lucas-Wieferich tail, reviewing public head 2e3c38a)
 and directed: read it, then plan the next step together. UNITED PLAN
