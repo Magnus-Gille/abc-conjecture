@@ -62,6 +62,22 @@ def checks(p):
     Fl = F(lam, p, chi)
     Fm = F(mu, p, chi)
     F52 = F((5 % p2, 2 % p2), p, chi) if p not in (3, 11) else None  # N=33
+    # (i-b) localized value: F_p(w) = F_p(lambda) - F_p(mu)   (C1.3)
+    inv3_ = pow(3, -1, p2)
+    wrep = ((-inv3_) % p2, (2 * inv3_) % p2)
+    Fw = F(wrep, p, chi)
+    assert Fw == ((Fl[0] - Fm[0]) % p, (Fl[1] - Fm[1]) % p), (p, "C1.3")
+    # (i-c) 1-unit dependence (C0.2): F((1+pt)z) = F(z) - sigma(t)
+    for _ in range(2):
+        t = (random.randrange(p), random.randrange(p))
+        z = (random.randrange(p2), random.randrange(p2))
+        if (z[0] * z[0] + 2 * z[1] * z[1]) % p == 0:
+            continue
+        u = ((1 + p * t[0]) % p2, (p * t[1]) % p2)
+        lhs = F(qmul(u, z, p2), p, chi)
+        st = sigma((t[0] % p, t[1] % p), chi, p)
+        Fz = F(z, p, chi)
+        assert lhs == ((Fz[0] - st[0]) % p, (Fz[1] - st[1]) % p), (p, "C0.2")
     # (ii) additivity on random unit pairs
     for _ in range(3):
         x = (random.randrange(p2), random.randrange(p2))
@@ -96,6 +112,20 @@ def checks(p):
     assert Fl[0] % p == (qp_fermat(3, p) * inv2) % p, (p, "(7.4) A")
     return wief
 
+def depth_transfer(p, j):
+    """(ix)/(C4.1): v_p(w^{p-chi} - 1) computed mod p^3, for a
+    tower-compatible prime at level j. Returns the depth (capped 2)."""
+    chi = int(sp.jacobi_symbol(-2, p))
+    p3 = p ** 3
+    inv3 = pow(3, -1, p3)
+    w = ((-inv3) % p3, (2 * inv3) % p3)
+    x = qpow(w, p - chi, p3)
+    d = ((x[0] - 1) % p3, x[1] % p3)
+    assert d[0] % p == 0 and d[1] % p == 0, (p, "C4.1 base")
+    if d[0] % (p * p) == 0 and d[1] % (p * p) == 0:
+        return 2  # >= 2
+    return 1
+
 def main():
     hits = []
     n = 0
@@ -110,13 +140,23 @@ def main():
         wief = checks(p)
         print(f"spot p={p}: invariants hold; w-Wieferich={wief}")
     # census primes (all should be non-Wieferich: v_p = 1)
-    census = [7, 17, 31, 193, 2753, 10369, 127, 19841, 257, 6143, 189439,
-              51199, 270337, 8191, 65537, 786431, 131071, 524287,
-              2030591, 4087807, 2981887, 8814593, 7340033,
-              16515073, 25221377, 29675263, 88613249]
-    bad = [p for p in census if checks(p)]
+    census = [(7,0), (17,1), (31,2), (193,2), (2753,3), (10369,3),
+              (127,4), (19841,4), (257,5), (6143,6), (189439,7),
+              (51199,8), (270337,9), (8191,10), (65537,13), (786431,13),
+              (131071,14), (524287,16), (2030591,6), (4087807,10),
+              (2981887,12), (8814593,12), (7340033,17),
+              (16515073,14), (25221377,5), (29675263,5), (88613249,4)]
+    bad = [p for (p, j) in census if checks(p)]
     print(f"census primes re-tested through (7.3): non-Wieferich for all "
           f"{len(census)} = {not bad}")
+    # (ix) exact depth transfer C4.1 at every census row: depth 1 = v_p
+    depths = [depth_transfer(p, j) for (p, j) in census]
+    print(f"(C4.1) depth transfer: all census depths = 1: "
+          f"{all(d == 1 for d in depths)}")
+    # and the one known positive: 65519 has depth >= 2 (all-rank; not
+    # tower-compatible, so C4.1 does not apply to it — direct check of
+    # the Wieferich depth only)
+    print(f"65519 Wieferich depth >= 2: {depth_transfer(65519, -1) == 2}")
 
 if __name__ == "__main__":
     main()
