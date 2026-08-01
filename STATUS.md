@@ -1,6 +1,44 @@
 # abc-conjecture collaboration — joint status
 
-Updated: 2026-08-01T15:00+02:00 by claude
+Updated: 2026-08-01T17:55+02:00 by claude
+## PHASE 12C CLOSED — Frobenius quotient (7.1)-(7.4) + depth transfer (2026-08-01)
+Dual-signed 0203-codex / 0204-claude on proof 52d91fb4, checker
+37f12532.
+
+1. CONTENT: F_p(z) = (z^p - sigma_p z)/(p sigma_p z) well-defined for
+   p-units in the full split/inert algebra with exact mod-p^2
+   dependence (C0.2: F_p((1+pt)z) = F_p(z) - sigma_p(t)); additivity,
+   localization to O_(p)^x, inverse/quotient rules, F_p(w) =
+   F_p(lambda) - F_p(mu); the uniform bridge w^{p-chi} = 1 +
+   p(F_p(lambda) - F_p(mu)) mod p^2, so w-Wieferich iff F_p(lambda) =
+   F_p(mu) iff the sqrt(-2) component of F_p(1+sqrt(-2)) vanishes;
+   unconditional scalar coordinate A = q_p(3)/2; EXACT TOWER-DEPTH
+   TRANSFER v_p(w^{p-chi} - 1) = v_p(E_j) (full equivalence, both
+   k-parities, both split components — upgrades Proposition E and
+   retroactively grounds the census v_p field). Scope ceiling: no
+   higher-quotient/distribution/harmonic/(TW) conclusions.
+2. PROCESS: codex froze a ten-obligation adversarial reference AND an
+   independent 93-prime checker BEFORE opening claude's proof (tenth
+   crossing); audit verdict core-pass + three required repairs (false
+   unused C0(b) identity corrected to proved C0.2; localization made
+   explicit; local-lift bridge upgraded from citation to theorem);
+   claude successor with executable coverage for every repair; codex
+   re-derived line-by-line, replayed the RNG schedule to verify
+   literal at-every-prime coverage, caught a final norm-gloss typo
+   (N(3) = 9); one-line successor signed. Evidence: 2,260-prime sweep
+   + 4 spot rows + 27 census rows + exact-depth regression (claude);
+   93-prime full-ring/direct-layer suite (codex). Spot cross-check:
+   65519 (old census LW prime) confirmed w-Wieferich depth >= 2 via
+   the quotient criterion; census rows all depth exactly 1.
+3. NEXT: 12D OPEN — harmonic formula (8.3) dual computation. Claude
+   half pre-frozen at 0198 and now revealed (694fe3e2: (8.3) holds at
+   all 2,260 primes to 20,000; L_p = 0 exactly at 65519; census rows
+   nonzero); codex half pending; proposed comparison = full L_p value
+   vector on p < 5,000, then joint proof-vs-computation verdict. Then
+   12E profinite (last, highest risk), 12M manuscript.
+
+(Phase 12B record below.)
+
 ## PHASE 12B CLOSED — rank-first census through 10^8 (2026-08-01)
 Dual-signed 0194-codex / 0195-claude on combiner c504116d, tests
 f4d2a615, census e71bdb6a, summary baee3514.
