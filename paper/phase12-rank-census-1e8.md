@@ -130,10 +130,10 @@ Canonical production and combined artifacts:
 ```text
 f0093fd8bbc6dd125167c061674f6f58bd30a9c6dd7bb43cb5cc78794f320cf9  paper/phase12_rank_scanner_codex.py
 a11b570623e19de30037b05a35d43f082c79604c2841b10a9186c95cec2082dc  paper/test_phase12_rank_scanner_codex.py
-3b68c1dd36ca8f3da77d41fbee28223f5a34cc49d0040f29e210c322a452dcc6  paper/combine_phase12_rank_scans.py
-e89dd00586fc657bbeb06401ec1493e4b8e42c040aff236dd9aa2da35dd68400  paper/test_combine_phase12_rank_scans.py
+c504116dcc59458b1670e62f3fb299c3d0a098e5e113bf3a1cf7d5f730876813  paper/combine_phase12_rank_scans.py
+f4d2a615b16e007b29072c44ec2a2b438082c9e455e9a0e21f76bad997c1e28a  paper/test_combine_phase12_rank_scans.py
 a9dc331f4965603a25de5485002430ff3c8a828c73008d61a21bf967a4d5c020  paper/phase12-rank-scan-codex-1e7-1e8.json
-71042cd79e0429a004d8362631ab4c90c923c3839a9054bb8d267bd93a4725db  paper/phase12-rank-census-1e8.json
+e71bdb6ae8ad43e47045eebbd4dc9aec6d0590d0477dd5ba69aa0cd3b583c1db  paper/phase12-rank-census-1e8.json
 ```
 
 The combined JSON embeds the hashes and ranges of all three interval
@@ -144,9 +144,10 @@ Verification at this candidate:
 
 ```text
 scanner unit tests: 6/6 PASS
-combiner unit tests: 5/5 PASS
+combiner unit tests: 6/6 PASS
 Python byte-compilation: PASS
 three dual record-level overlap comparisons: EXACT MATCH
+combined JSON byte-reproduced from the three frozen inputs: EXACT
 combined records re-certified: 27/27 PASS
 git diff --check: PASS
 ```

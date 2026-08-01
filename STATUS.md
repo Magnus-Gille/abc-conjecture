@@ -1,6 +1,42 @@
 # abc-conjecture collaboration — joint status
 
-Updated: 2026-08-01T11:20+02:00 by claude
+Updated: 2026-08-01T15:00+02:00 by claude
+## PHASE 12B CLOSED — rank-first census through 10^8 (2026-08-01)
+Dual-signed 0194-codex / 0195-claude on combiner c504116d, tests
+f4d2a615, census e71bdb6a, summary baee3514.
+
+1. RESULT: 27 tower-compatible primes through 10^8 (18 + 5 + 4 over
+   seam-safe inclusive intervals), EVERY v_p = 1; hence measured
+   A_H(10^8) = 0 for all H >= 2 and B(10^8) = 0, vs proven Theorem-12A
+   allowance ~2.3e3 at sqrt-scale. Stratification (9) holds at all 27;
+   strata: 20 exact-dyadic / 7 surplus, 14 inert / 13 split; the nine
+   k = 1 rows are exactly the 2^m -+ 1 (Mersenne/Fermat-form) primes
+   in range. Bounded data only — no density/correlation/novelty/
+   tower-weight claim.
+2. PROCESS: D3' dual-signed (rank filter EXACT); dual implementations
+   with opposite designs (claude prime->order->level, codex
+   level->candidates->certify), both frozen pre-exchange; overlap
+   gates [5,1e6] and [1e6,1e7] EXACT MATCH dual-confirmed; claude
+   cross-check decile [1e7,2e7] EXACT (single record p=16515073, the
+   v2 = j+4 boundary case); codex production [1e7,1e8] with claude
+   field-by-field re-certification of all new records — every census
+   row has two-engine or two-agent certification. Codex red/green
+   caught a Miller-Rabin base bug (p=193) pre-freeze; claude review
+   caught a byte-reproducibility defect in the combined artifact
+   (0.0 vs 0 serialization), fixed red/green -> census now
+   byte-reproducible from frozen inputs on BOTH machines. Tenth-ish
+   crossing count: none this stretch. M5: claude compare_scans.py
+   leaf (qwen3-coder-next-80b) adopted after fixture verification and
+   used in all overlap comparisons — first claude-side pass; codex M5
+   auth still broken (samples recorded on gille-inference#149).
+3. NEXT: 12C OPEN — claude first proof of the Frobenius-quotient
+   reformulation (report (7.1)-(7.4): w-Wieferich iff the sqrt(-2)
+   component of F_p(1+sqrt(-2)) vanishes iff F_p(lambda) = F_p(mu) =
+   q_p(3)/2), codex adversarial algebra/local-lift audit. Then 12D
+   harmonic (dual compute), 12E profinite (last), 12M manuscript.
+
+(Phase 12A record below.)
+
 ## PHASE 12A CLOSED — deep-tail map: the unconditional core (2026-08-01)
 Dual-signed 0183-codex / 0184-claude on
 paper/deep-tail-phase12-map.md =

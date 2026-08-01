@@ -105,6 +105,19 @@ class CombinationTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "contiguous"):
             combine.combine_scans(sources)
 
+    def test_integral_weighted_defect_has_canonical_integer_type(self) -> None:
+        result = combine.combine_scans(
+            [
+                combine.SourceScan(
+                    "only.json",
+                    "a" * 64,
+                    {"range": [5, 10], "records": [new_record(7, 0)]},
+                )
+            ]
+        )
+        self.assertEqual(result["B_contribution"], 0)
+        self.assertIs(type(result["B_contribution"]), int)
+
     def test_duplicate_prime_is_rejected(self) -> None:
         sources = [
             combine.SourceScan(

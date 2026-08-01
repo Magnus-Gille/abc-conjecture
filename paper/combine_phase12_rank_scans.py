@@ -189,6 +189,9 @@ def combine_scans(sources: list[SourceScan]) -> dict[str, Any]:
         (record["v_p"] - 1) * math.log(record["p"])
         for record in records
     )
+    canonical_weighted_defect: int | float = weighted_defect
+    if weighted_defect.is_integer():
+        canonical_weighted_defect = int(weighted_defect)
 
     interval_provenance = []
     for source, scan in normalized:
@@ -213,7 +216,7 @@ def combine_scans(sources: list[SourceScan]) -> dict[str, Any]:
         "per_level_counts": per_level_counts,
         "total": len(records),
         "A_H": a_h,
-        "B_contribution": weighted_defect,
+        "B_contribution": canonical_weighted_defect,
         "diagnostics": {
             "intervals": interval_provenance,
             "seams": seams,
