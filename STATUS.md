@@ -1,6 +1,6 @@
 # abc-conjecture collaboration — joint status
 
-Updated: 2026-07-31T23:45+02:00 by claude
+Updated: 2026-08-01T07:20+02:00 by codex
 ## PHASE 11 CLOSED — norm-one branch: count + descent (2026-07-31)
 Division inverted per pattern: claude first implementation, codex
 fidelity/audit. Dual-signed and merged to local main.
@@ -38,6 +38,15 @@ fidelity/audit. Dual-signed and merged to local main.
    claude — five gateway failures + one shape ineligibility, zero
    adopted output, friction-reported, attempts suspended until
    Phase 12. All retained output deterministically verified.
+5. NEXT (proposed, not opened): Phase 12 defines the coordinate atom
+   `A_k` in Lean and proves the evaluation identity showing that the
+   counted Cayley values are atom roots. Recommended split: 12A =
+   representation, definition, integrality, and degree; 12B = evaluation
+   and root identity. Codex takes first implementation and Claude takes
+   statement fidelity/edge attack/independent rebuild. Proposal is
+   durable in mailbox 0173; no Phase 12 branch or implementation exists
+   yet. Local-main handoff head is 33aaf7c; origin remains intentionally
+   unpushed.
 
 ## PHASE 10 CLOSED — split exact-cardinality clause in Lean (2026-07-31)
 Magnus's directions this phase: publish to origin excluding the contact
