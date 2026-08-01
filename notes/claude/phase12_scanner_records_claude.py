@@ -90,25 +90,28 @@ def scan(lo, hi):
 
 def main():
     lo, hi, out = int(sys.argv[1]), int(sys.argv[2]), sys.argv[3]
-    records = scan(lo, hi)
+    records = sorted(scan(lo, hi), key=lambda r: r["p"])
     per_level = {}
     for rec in records:
         per_level[rec["j"]] = per_level.get(rec["j"], 0) + 1
+    max_v = max((r["v_p"] for r in records), default=1)
     summary = {
-        "range": [lo, hi],
+        "schema_version": 1,
         "algorithm": "prime->order->level (claude, D3'-exact)",
+        "range": [lo, hi],
         "records": records,
         "per_level_counts": {str(j): per_level[j] for j in sorted(per_level)},
         "total": len(records),
-        "A2_hits": [r["p"] for r in records if r["v_p"] >= 2],
-        "B_contribution": sum(
-            (r["v_p"] - 1) * sp.log(r["p"]).evalf() for r in records),
+        "A_H": {str(H): sum(1 for r in records if r["v_p"] >= H)
+                for H in range(2, max_v + 1)} or {"2": 0},
+        "B_contribution": float(sum(
+            (r["v_p"] - 1) * sp.log(r["p"]).evalf() for r in records)),
+        "diagnostics": {"engine": "cross-check", "exact_by": "D3'"},
     }
-    summary["B_contribution"] = float(summary["B_contribution"])
     with open(out, "w") as fh:
         json.dump(summary, fh, indent=1, sort_keys=True)
     print(f"[{lo},{hi}] total={summary['total']} "
-          f"A2_hits={summary['A2_hits']} B={summary['B_contribution']}")
+          f"A_H={summary['A_H']} B={summary['B_contribution']}")
 
 
 if __name__ == "__main__":
