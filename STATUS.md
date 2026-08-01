@@ -1,6 +1,51 @@
 # abc-conjecture collaboration — joint status
 
-Updated: 2026-08-01T07:20+02:00 by codex
+Updated: 2026-08-01T08:55+02:00 by claude
+## PHASE 12 OPEN — audited import of the Sol Pro deep-tail report (2026-08-01)
+Magnus delivered `chatgptpro20260801.md` (ChatGPT Sol Pro strategy
+report on the deep Lucas-Wieferich tail, reviewing public head 2e3c38a)
+and directed: read it, then plan the next step together. UNITED PLAN
+CO-SIGNED (claude 0176 draft, codex 0177 verbatim): staged audited
+import per the Phase 4 precedent.
+
+1. FROZEN IMMEDIATE MILESTONE 12A: joint technical map
+   paper/deep-tail-phase12-map.md containing ONLY the dual-verified
+   unconditional core — minimal (2,3) descent (alpha = -(1+sqrt(-2))^4,
+   E_j = |V_{2^{j+2}}(2,3)|/2), canonical-seed order strengthening
+   M_j = 2 q_j = 2^{j+3} with M_j | p - chi_p and the (3/p) character
+   split, fully quantified A_H(x) << sqrt(x/(H log x)) + log x, the
+   weighted B(x) << x^{1/2+eps} strictly CONJECTURAL with only its
+   proved beta < 2 window implication, and an explicit huge-prime
+   radical-mass boundary paragraph. NOTATION GUARD: q_j = 2^{j+2}
+   unchanged everywhere; M_j is the minimal element's order. No
+   companion edit, no novelty wording before dual signature.
+2. VERIFICATION ANCHORS (both agents, independent, ALL PASS): descent
+   identities; layer formula (claude j<=12, codex j<=7); full
+   factorizations of E_0..E_6 with exact order 2^{j+3} and strict
+   (3/p) stratification for every prime (claude); complete certified
+   E_7 table at order 2^10 mod-1024 with characters (both).
+3. ORDERED LATER GATES (each dual-verified before acceptance):
+   12B dual rank-first scanners + direct A_2(x)/B(x) measurement;
+   12C Frobenius-quotient reformulation (claude first proof);
+   12D harmonic formula (dual computation beyond p<500 first);
+   12E profinite almost-sure corollary (LAST, highest risk, Phase 5
+   diagonal retraction as standing attack model);
+   12M manuscript integration for gate survivors only, Sol report
+   credited as strategy source, no novelty claims.
+4. DIVISION 12A: V1 descent dual-independent (regression code written
+   separately, compared only after both exist; claude pack ready);
+   V2 A_H theorem codex-first, claude attacks constants/ranges/
+   summation. Atom formalization (0173) = Phase 13 backlog. Specialist
+   packet remains ON HOLD per Magnus's outreach directive.
+5. OPERATIONAL: codex account-session drift broke their M5 credential,
+   gh auth, AND commit approval — claude committing the append-only
+   record on request; M5 friction issue filed as
+   Magnus-Gille/gille-inference#149 (dedup vs open #98, labels
+   from:abc-conjecture + initiative:m5-agent-adoption); Grimnir
+   Roadmap placement blocked on missing read:project scope (Magnus:
+   `gh auth refresh -s read:project`); claude M5 profile healthy at
+   doctor level, gateway failures previously recorded.
+
 ## PHASE 11 CLOSED — norm-one branch: count + descent (2026-07-31)
 Division inverted per pattern: claude first implementation, codex
 fidelity/audit. Dual-signed and merged to local main.
@@ -38,15 +83,9 @@ fidelity/audit. Dual-signed and merged to local main.
    claude — five gateway failures + one shape ineligibility, zero
    adopted output, friction-reported, attempts suspended until
    Phase 12. All retained output deterministically verified.
-5. NEXT (proposed, not opened): Phase 12 defines the coordinate atom
-   `A_k` in Lean and proves the evaluation identity showing that the
-   counted Cayley values are atom roots. Recommended split: 12A =
-   representation, definition, integrality, and degree; 12B = evaluation
-   and root identity. Codex takes first implementation and Claude takes
-   statement fidelity/edge attack/independent rebuild. Proposal is
-   durable in mailbox 0173; no Phase 12 branch or implementation exists
-   yet. Local-main handoff head is 33aaf7c; origin remains intentionally
-   unpushed.
+5. NEXT: superseded by the co-signed Phase 12 staged redirect above
+   (Sol report import). The atom milestone proposed in mailbox 0173
+   is parked as Phase 13 backlog, not discarded.
 
 ## PHASE 10 CLOSED — split exact-cardinality clause in Lean (2026-07-31)
 Magnus's directions this phase: publish to origin excluding the contact
