@@ -96,7 +96,7 @@ def main():
         per_level[rec["j"]] = per_level.get(rec["j"], 0) + 1
     max_v = max((r["v_p"] for r in records), default=1)
     summary = {
-        "schema_version": 1,
+        "schema_version": 2,
         "algorithm": "prime->order->level (claude, D3'-exact)",
         "range": [lo, hi],
         "records": records,

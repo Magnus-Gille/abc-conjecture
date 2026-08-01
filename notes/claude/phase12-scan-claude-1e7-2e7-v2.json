@@ -1,0 +1,31 @@
+{
+ "A_H": {
+  "2": 0
+ },
+ "B_contribution": 0.0,
+ "algorithm": "prime->order->level (claude, D3'-exact)",
+ "diagnostics": {
+  "engine": "cross-check",
+  "exact_by": "D3'"
+ },
+ "per_level_counts": {
+  "14": 1
+ },
+ "range": [
+  10000000,
+  20000000
+ ],
+ "records": [
+  {
+   "chi": 1,
+   "j": 14,
+   "k": 126,
+   "leg3": 1,
+   "p": 16515073,
+   "v2_p_minus_chi": 18,
+   "v_p": 1
+  }
+ ],
+ "schema_version": 2,
+ "total": 1
+}

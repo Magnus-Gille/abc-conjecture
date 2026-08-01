@@ -147,10 +147,10 @@ def _layer_record_for_prime(p: int, j: int) -> dict[str, int] | None:
         "p": p,
         "j": j,
         "k": (p - chi) // modulus_order,
-        "valuation": valuation,
+        "v_p": valuation,
         "chi": chi,
-        "three_symbol": legendre(3, p),
-        "two_depth": valuation_two(p - chi),
+        "leg3": legendre(3, p),
+        "v2_p_minus_chi": valuation_two(p - chi),
     }
 
 
@@ -218,39 +218,35 @@ def scan(limit: int, lower: int = 5) -> dict[str, Any]:
 
     maximum_valuation = max(
         2,
-        max((record["valuation"] for record in records), default=1),
+        max((record["v_p"] for record in records), default=1),
     )
     a_h = {
         str(depth): sum(
-            record["valuation"] >= depth for record in records
+            record["v_p"] >= depth for record in records
         )
         for depth in range(2, maximum_valuation + 1)
     }
-    depth_hits = [
-        record for record in records if record["valuation"] >= 2
-    ]
     weighted_defect = math.fsum(
-        (record["valuation"] - 1) * math.log(record["p"])
+        (record["v_p"] - 1) * math.log(record["p"])
         for record in records
     )
 
     return {
-        "schema_version": 1,
+        "schema_version": 2,
         "algorithm": "level-first-residue-v1",
-        "lower": lower,
-        "limit": limit,
-        "candidate_visits": candidate_visits,
-        "distinct_candidates_tested": len(primality_cache),
-        "prime_candidates": sum(primality_cache.values()),
-        "record_count": len(records),
+        "range": [lower, limit],
         "records": records,
-        "per_level": per_level,
         "per_level_counts": {
             level: len(primes) for level, primes in per_level.items()
         },
-        "depth_hits": depth_hits,
+        "total": len(records),
         "A_H": a_h,
-        "B": weighted_defect,
+        "B_contribution": weighted_defect,
+        "diagnostics": {
+            "candidate_visits": candidate_visits,
+            "distinct_candidates_tested": len(primality_cache),
+            "prime_candidates": sum(primality_cache.values()),
+        },
     }
 
 

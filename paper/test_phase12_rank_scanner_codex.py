@@ -13,55 +13,55 @@ EXPECTED_RECORDS = {
         "p": 7,
         "j": 0,
         "k": 1,
-        "valuation": 1,
+        "v_p": 1,
         "chi": -1,
-        "three_symbol": -1,
-        "two_depth": 3,
+        "leg3": -1,
+        "v2_p_minus_chi": 3,
     },
     (17, 1): {
         "p": 17,
         "j": 1,
         "k": 1,
-        "valuation": 1,
+        "v_p": 1,
         "chi": 1,
-        "three_symbol": -1,
-        "two_depth": 4,
+        "leg3": -1,
+        "v2_p_minus_chi": 4,
     },
     (31, 2): {
         "p": 31,
         "j": 2,
         "k": 1,
-        "valuation": 1,
+        "v_p": 1,
         "chi": -1,
-        "three_symbol": -1,
-        "two_depth": 5,
+        "leg3": -1,
+        "v2_p_minus_chi": 5,
     },
     (193, 2): {
         "p": 193,
         "j": 2,
         "k": 6,
-        "valuation": 1,
+        "v_p": 1,
         "chi": 1,
-        "three_symbol": 1,
-        "two_depth": 6,
+        "leg3": 1,
+        "v2_p_minus_chi": 6,
     },
     (127, 4): {
         "p": 127,
         "j": 4,
         "k": 1,
-        "valuation": 1,
+        "v_p": 1,
         "chi": -1,
-        "three_symbol": -1,
-        "two_depth": 7,
+        "leg3": -1,
+        "v2_p_minus_chi": 7,
     },
     (189_439, 7): {
         "p": 189_439,
         "j": 7,
         "k": 185,
-        "valuation": 1,
+        "v_p": 1,
         "chi": -1,
-        "three_symbol": -1,
-        "two_depth": 10,
+        "leg3": -1,
+        "v2_p_minus_chi": 10,
     },
 }
 
@@ -80,12 +80,10 @@ class ArithmeticTests(unittest.TestCase):
     def test_characters_and_two_adic_depth(self) -> None:
         for (p, _), expected in EXPECTED_RECORDS.items():
             self.assertEqual(scanner.legendre(-2, p), expected["chi"])
-            self.assertEqual(
-                scanner.legendre(3, p), expected["three_symbol"]
-            )
+            self.assertEqual(scanner.legendre(3, p), expected["leg3"])
             self.assertEqual(
                 scanner.valuation_two(p - expected["chi"]),
-                expected["two_depth"],
+                expected["v2_p_minus_chi"],
             )
 
         with self.assertRaisesRegex(ValueError, "zero"):
@@ -129,13 +127,28 @@ class LayerTests(unittest.TestCase):
             [(7, 0), (17, 1), (31, 2), (127, 4), (193, 2)],
         )
         self.assertEqual(
-            result["per_level"],
-            {"0": [7], "1": [17], "2": [31, 193], "4": [127]},
+            result["per_level_counts"],
+            {"0": 1, "1": 1, "2": 2, "4": 1},
         )
-        self.assertEqual(result["record_count"], 5)
-        self.assertEqual(result["depth_hits"], [])
+        self.assertEqual(result["total"], 5)
         self.assertEqual(result["A_H"], {"2": 0})
-        self.assertEqual(result["B"], 0.0)
+        self.assertEqual(result["B_contribution"], 0.0)
+        self.assertEqual(result["range"], [5, 200])
+        self.assertEqual(result["schema_version"], 2)
+        self.assertEqual(
+            set(result),
+            {
+                "schema_version",
+                "algorithm",
+                "range",
+                "records",
+                "per_level_counts",
+                "total",
+                "A_H",
+                "B_contribution",
+                "diagnostics",
+            },
+        )
 
 
 if __name__ == "__main__":
