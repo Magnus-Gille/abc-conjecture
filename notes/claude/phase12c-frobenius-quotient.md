@@ -194,7 +194,8 @@ w^{p−χ_p} − 1 = a^{2k} − 1 gives (C4.1). ∎
 [Audit note: LTE is used in the classical form for odd p in an
 unramified local field: p | x − 1, p ∤ n ⇒ v(xⁿ − 1) = v(x − 1),
 applied with x = −a resp. x = a², n = k. No ramified case arises:
-p ∤ 6 = N(λμ)·2 keeps everything unramified over p.]
+p ∤ 6 excludes the ramified prime 2 and keeps λ, μ p-units, so
+everything is unramified over p.]
 
 ## C4′. Scope boundary
 
