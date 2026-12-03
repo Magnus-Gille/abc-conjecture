@@ -1,0 +1,24 @@
+P=256 X=16 primes=5 zero_digits=0 hits=0
+cross-prime digit pairs=0 model=1.47757046 same-prime=0
+cross-prime raw pairs, distance <= X: 0 model=0.11399297 same-prime=0
+cross-prime raw pairs, distance <= P: 3 model=1.77207254 same-prime=2
+P=4096 X=64 primes=55 zero_digits=0 hits=0
+cross-prime digit pairs=14 model=14.5063748 same-prime=2
+cross-prime raw pairs, distance <= X: 0 model=0.293910283 same-prime=0
+cross-prime raw pairs, distance <= P: 19 model=18.6667205 same-prime=2
+P=65536 X=256 primes=708 zero_digits=0 hits=0
+cross-prime digit pairs=144 model=150.787859 same-prime=0
+cross-prime raw pairs, distance <= X: 2 model=0.748062623 same-prime=0
+cross-prime raw pairs, distance <= P: 182 model=191.132188 same-prime=0
+P=1048576 X=1024 primes=9169 zero_digits=0 hits=0
+cross-prime digit pairs=1640 model=1579.25964 same-prime=2
+cross-prime raw pairs, distance <= X: 2 model=1.94938755 same-prime=0
+cross-prime raw pairs, distance <= P: 1999 model=1995.19959 same-prime=2
+P=16777216 X=4096 primes=123170 zero_digits=0 hits=0
+cross-prime digit pairs=17836 model=17799.1673 same-prime=0
+cross-prime raw pairs, distance <= X: 8 model=5.48517085 same-prime=0
+cross-prime raw pairs, distance <= P: 22551 model=22464.5182 same-prime=2
+P=67108864 X=8192 primes=455785 zero_digits=0 hits=0
+cross-prime digit pairs=60569 model=60919.3106 same-prime=0
+cross-prime raw pairs, distance <= X: 12 model=9.38358476 same-prime=0
+cross-prime raw pairs, distance <= P: 76595 model=76865.6354 same-prime=0

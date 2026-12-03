@@ -1,0 +1,65 @@
+# Research session of 3 December 2026 on the fourth consecutive-seed layer
+
+Session window: 16:08–17:08 UTC, with two exploratory agents, two verification agents and a literature agent. At the close the public branch tips were checked again, all ten frozen artifact hashes matched, and the independent fixed-seed verifier reproduced $W_{10}(1,8,9)=1$.
+
+The research baseline is the local checkout of Magnus-Gille/abc-conjecture, verified against the live branch codex/abc-research at cc5a89c3caaa79d634b7097625a6764c3d2f25e2. Public main was 2e3c38af48d25046bf8345ba68e968b8df77b313. The family has $c=2t+1$ and the new layer at depth four is $h(c)=c^8-32c^6+160c^4-256c^2+128$. On a shell $X<c\le2X$ the question is how often a large prime square divides $h(c)$. Earlier work puts the joint depth-three natural density at $0.9208429375906268241\ldots$ and the fourth-depth *local* prediction at $0.9108415320809450746\ldots$. [Previous results and definitions](abc_transfer_independent_review.md)
+
+## Large squares and what survives in the octic
+
+The previous handwritten bounds covered square bases up to exponent 1.001 and from 3.175 upwards, in addition to the ordinary small-prime sieve. A single real determinant cut and integral line slices now cover every composite or prime square base in $[X^{0.99},X^{1.0048}]$ outside $O(X^{0.99999})$ inputs. An analysis of cofactor surfaces of total degree three covers composite or prime square bases at least $X^{3.155}$ outside $O(X^{0.9999})$ inputs. Both estimates admit any fixed multiplicative constant in the cutoff in the applicable dyadic boxes. The two arguments specialize the external weighted determinant theorem. Independent source-level review and exact rational parameter checks support them; neither has an end-to-end formal check. [Lower interval](abc_octic_square_line_cut.md) · [Upper interval](abc_octic_square_cubic_surface.md) · [Independent upper-interval review](abc_octic_upper_surface_peer_review.md)
+
+Let $S_1(c)$ be the product of primes occurring exactly once in $h(c)$. **For every fixed $A>0$ the product exceeds $A c^{0.105}$ outside $O_A(X^{0.99999})$ inputs on a dyadic shell.** In particular it exceeds $c^{1/10}$ for a proportion tending to one. Write $Q_k$ for the largest integer with $Q_k^k\mid h(c)$. The integer inequality $|h|\le S_1Q_2^2Q_3$ and the new upper cutoffs for $Q_2,Q_3$ give the exponent $8-2(3.155)-1.585=0.105$. The cubic argument first reaches 1.63 by a mixed-degree estimate with 300 exact parameter cells. A plane incidence refinement reaches 1.601, and a ruling of a projective surface plus a nonlinear curve estimate reaches 1.585. A separate adaptive stopping argument gives a fourth-divisor exponent below 0.929. These are handwritten specializations with exact finite checks. The once-occurring primes can coexist with a large prime square. [Mixed-degree proof](abc_octic_cube_simple_mass.md) · [Independent cubic review](abc_octic_cube_mixed_peer_review.md) · [Plane refinement](abc_octic_cube_plane_arrangement.md) · [Final bound and verifier](abc_octic_cube_one_tenth.md) · [Fourth-power estimate](abc_octic_fourth_stopping.md)
+
+In particular, on all but a density-zero set, any abc hit through depth four caused by a prime square in the remaining interval has quality at least $10000/9997-o(1)$: the primitive triple has height $c^{16}$ and radical at most $c^{17}/(4p)$. Almost all hits in absolute-density terms are of this type. The smaller value $1.0003$ is strictly below this limit. Scarcity of such hits would suffice to prove the local product gives the squarefree density. We have no bound of the required strength on the number of inputs with a single square prime near $c^2$.
+
+## Which variable is being counted?
+
+| Sampled variable | Result |
+| --- | --- |
+| Consecutive starts $t$ | The gap from the local product is captured by hits that pass the small-prime tests. At depth four, raising the cutoff to $X^{0.99}$ leaves an error $O(X^{0.99525})$ in the counting identity. At any fixed depth, a separate distribution identity characterizes vanishing large-square mass via convergence of a single negative moment of the defect. Agreement only at $W_n=1$ allows large squares already excluded by the small-prime sieve. [Hit comparison](abc_w4_single_cut_hit_corollary.md) · [Distribution and sharp limitations](abc_w4_masking_identity.md) |
+| Positive squarefree twist parameters $d$ by size $M$ | For the projective octic twists $h(c)=d y^2$, at most $O(M/(\log M)^{63/64})$ parameters give a rational point. The locally soluble positive odd family has order $M/(\log M)^{7/8}$, so the ratio of rationally soluble to locally soluble parameters tends to zero at least as fast as $(\log M)^{-7/64}$. For **integer inputs of any height**, the number with squarefree kernel at most $M$ is $O(M/(\log M)^{127/128})$. For $d=193$ a reproducible finite obstruction rules out all rational points despite local solubility everywhere. These statements use a sieve at primes of the kernel and a uniform unit-equation theorem for the last bound. [Derivation](abc_octic_kernel_height_sieve.md) · [The explicit twist 193](abc_octic_prime_hasse.md) · [Proposed extension to other irreducible even-degree norm forms](abc_octic_twist_generalization.md) |
+| Prime twist parameters $d\equiv1\bmod32$ | The fraction of these primes realized as the squarefree part of an octic value at an odd integral input has upper density at most $0.000018187472142$. The projective and integral conditions have different local sign tests. A reciprocity obstruction also applies to arbitrarily many prime factors from this congruence class. [Proof and numerical masks](abc_octic_cofactor_descent.md) |
+| Very sparse starts $t=2^m-1$ | Complete factorization and primality certificates verify 24 examples with $W_4=1$ and quality strictly above one, including $m=60$. Their exceptional quality comes from the original legs. The growing-cutoff and positive-density results for exponent $m$ carry an explicit non-Wieferich restriction. [Exponent sieve](abc_power_two_hit_sieve.md) · [Growing exponent progressions](abc_power_two_growing_progression.md) · [Exact certificate verifier](abc_power_two_exact_hit_verify.py) |
+
+## Fixed rational maps, quality and alternate quotient routes
+
+* A real Rolle and Riemann–Hurwitz argument shows that degree 16 is minimal for a rational Belyi map on the input line marking the octic roots. More generally, the degree-based single-prime quality guarantee cannot exceed $16/(17-\eta)$ for $p=c^{\eta+o(1)}$, $1<\eta\le4$. [Proof and formal arithmetic check](abc_octic_marked_line_quality.md) · [Octic equality case](abc_octic_degree_eight_extremal.md)
+* On the original transfer factors, there are exactly five rational identities up to target permutation that detect the last layer, at **every** fixed dyadic layer degree $d\ge4$. Two use the full support. The standard transfer triple has higher quality than the other at every odd seed. An exhaustive octic check tested 129,205 candidate triples of forms and found the five in the proof. [Proof and verifier](abc_dyadic_line_unit_equations.md)
+* Simple primes $p\le X$ in the octic contribute on average $(1+o(1))\log X$ to its log radical. With the earlier cube and fourth-power tails one gets mean radical exponent at least $179/50$ and mean individual quality at most $3277/2567$. With the new square and cube ranges these improve to $737/200=3.685$ and $2982448/2355401<1.267$, respectively. With the final cube input they reach $1483/400$ and a mean quality upper bound below $1.264$. [Mean estimates and assumptions](abc_octic_mean_quality.md)
+* The genus-three curve has an elliptic quotient and a genus-two quotient with absolutely simple Jacobian. Every pullback of the octic by a fixed rational change of variable retains irreducible factors of degree divisible by eight after removing squares. These facts explain the limitations of reducing to a quartic family. [Quotients and rational substitutions](abc_octic_quotient_obstruction.md)
+
+## Recent literature and the central prime
+
+Choi’s 1 December 2026 preprint bounds integral points on quadratic elliptic twists in its specified rank families. The elliptic quotient here has reduced denominator exactly $y^2$ when $h(c)=d y^2$, precisely where the repeated prime occurs, so the estimate does not count the required points. The review also checks Bartel–Morgan’s 27 November revision, the classical descent and conditional comparisons, and the published estimates for binary forms. A separate collision argument gives $O(X^{\max(4-2\eta,0)+o(1)})$ triples in which two distinct odd positive inputs in the shell share a square prime $p\ge X^\eta$ for $\eta>3/2$. This gives a power saving for repeated occurrences of the same prime. Above $p\ge aX^{1.5775}$, two such primes in one seed also have a product in the excluded square-base range. After discarding $O_a(X^{0.9999})$ incidences the prime–seed graph is therefore a matching. Counting those single hits remains necessary. [Matching proof and a precise central Fourier target](abc_octic_middle_matching.md) The traditional descent through $x-\theta$ is classical. Our twist argument studies the number of small orientations passing its tests. [Literature, collision proof and exact examples](abc_octic_collision_literature.md) · [Choi](https://arxiv.org/abs/2612.01601) · [Bruin–Stoll](https://doi.org/10.1090/S0025-5718-09-02255-8) · [Clark–Watson](https://www.numdam.org/item/CRMATH_2018__356_9_911_0.pdf)
+
+For the explicit twist $193y^2=h(c)$ the elliptic quotient does have rational points. For example $193y^2=g(u)$ with $g(u)=u^4-32u^3+160u^2-256u+128$ contains $(-14/9,188/81)$ and $(14/23,188/529)$. Neither $u$ is a rational square. The second point gives elliptic abscissa $100352/2209$ on the integral model in the literature note. The denominator prime 47 persists on passing to the short integral model, so Nagell–Lutz gives a point of infinite order. This directly illustrates the extra $u=c^2$ condition. The [prime-twist certificate](abc_octic_prime_hasse.py) reduces 2,048 descent candidates for the genus-three curve to 32 at the dyadic place and zero after the prime 31.
+
+## Verification and scope
+
+Three local Lean files compiled with the pinned compiler. They cover the degree/quality inequalities, the exact hit threshold with its arithmetic hypotheses, and the prime-product divisibility and exponent calculation behind the one-tenth bound. Each geometric determinant estimate remains a handwritten input. [Simple-prime divisibility](OcticSimplePrimeMass.lean). [Degree and quality](MarkedLineQuality.lean) · [Exact hit threshold](ExactConsecutiveHit.lean) · [Exceptions at small inputs](abc_w4_exact_hit_threshold.md)
+
+The local proofs concern varying starts at fixed depth or the separately stated sparse exponent family. The [fixed $(1,8,9)$ work](abc_fixed_seed_layer8.md) remains a different question. The Phase 9 bounded local mean predates the present work. The research-branch origin and all ten entries of output/SHA256SUMS were checked again at the end of the session. No tracked diff or staged diff was present. The live external OpenAI math main still matched the cited source snapshot 3344da59991ed94f9ba711217b29c1d760badfa6. No manuscript, frozen evidence, branch or remote change was required. The geometry, sieve proofs and the general twist extension invite independent mathematical review. No priority claim is made.
+
+
+### Replaying the main checks
+
+From the repository root, the following commands reproduce the arithmetic parts of the principal claims. The notes linked above specify the source theorems and geometric steps separately.
+
+    python3 -B notes/codex/research/abc_octic_square_line_cut_check.py
+    python3 -B notes/codex/research/abc_octic_square_cubic_surface_check.py
+    python3 -B notes/codex/research/abc_octic_cube_simple_mass_check.py
+    python3 -B notes/codex/research/abc_octic_cube_plane_arrangement_check.py
+    python3 -B notes/codex/research/abc_octic_cube_one_tenth_check.py
+    python3 -B notes/codex/research/abc_octic_prime_hasse.py
+    python3 -B notes/codex/research/abc_octic_collision_literature_check.py
+    python3 -B notes/codex/research/abc_dyadic_line_unit_check.py
+    python3 -B notes/codex/research/abc_power_two_exact_hit_verify.py notes/codex/research/abc_power_two_hit_certificates.json
+    sha256sum -c output/SHA256SUMS
+
+From the formal directory run each command with the repository's Lean 4.32.2 toolchain.
+
+    lake env lean ../notes/codex/research/OcticSimplePrimeMass.lean
+    lake env lean ../notes/codex/research/ExactConsecutiveHit.lean
+    lake env lean ../notes/codex/research/MarkedLineQuality.lean
+
+The exponent sieve was independently regenerated and compared through $10^7$, including 672,045 full lifted classes. The C++ exhaustive local-mask calculation checked 6,033 split primes plus the smaller nonsplit classes to the derived finite cutoffs. The prime/quality and twist verifiers passed independently of these determinant parameter checks.

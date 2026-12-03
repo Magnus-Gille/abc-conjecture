@@ -1,0 +1,46 @@
+# A radial plane ruling and the one-tenth simple-prime bound
+
+3 December 2026. Refining two small dimensions in the mixed Hilbert note gives $Q_3=o_{\rm prob}(c^{1.585})$ and $S_1/c^{0.105}\to\infty$ in probability. In particular the product of primes appearing exactly once in the octic is greater than its input to the power $1/10$ outside a power-saving exceptional set. This uses the plane incidence note for higher-dimensional linear left images. The geometry in the two additional cases below was independently checked.
+
+## The nonlinear vertical curve image
+
+In the rank-deficient case $j=2,r=1$, let $Z$ be a nonlinear left-image curve of degree $m\ge2$. On its projective normalization, the homogeneous coordinate functions $A_i$ have effective zero divisors $D_i$ of degree $m$. They are all sections of the same line bundle. Distinct indices have distinct divisors, since equal divisors would give a constant conjugate ratio and that arithmetic exception has been discarded. Put $D=\max_i D_i$ coefficientwise and $z=\deg D-m$. Then ${m+z\choose m}\ge8$: a divisor of degree $m+z$ admits at most that many sub-divisors of degree $m$, as seen by labelling each multiplicity separately.
+
+The reciprocal map $[1/A_i]$ has pulled-back hyperplane degree $z$. Indeed, after clearing the common pole divisor $D$, the coordinate sections of $\mathcal O(D)\otimes\mathcal O(1)^{-1}$ have no base point, since at each point some $D_i$ attains the maximum. Passing to coordinatewise cubes gives $e_1=3z$, with left degree $e_0=m$. The leading-coefficient argument of the mixed note applies to the graph over this curve and yields
+$$
+ \delta_2^{-2}\ \ge\ m/(UV)+3z/V^2 .
+$$
+For uniformity, the source hypothesis allows any fixed upper bound on the degree of $Y$, hence on $m$. Projective curves of bounded degree in fixed ambient dimension have uniformly bounded homogeneous generators: for example, parametrize the finite set of Hilbert-polynomial families by Hilbert schemes, and use relative Serre vanishing on each. Alternatively one can avoid any bounded-generator theorem here: for $m\ge7$, direct left-projection degree alone gives $\delta_2^{-2}\ge m/(UV)$ on the cylinder by using total left degree and the independent nonconstant $b_1$ powers (weight $V$); when $m$ exceeds a fixed cutoff this is already stronger than needed. For the bounded $m$ that remain the graph-kernel elimination from the mixed note adds these bounded homogeneous generators of $Z$, leaving the same finite-initial-ideals proof of uniform bigraded estimates. In that construction the substitution kernel into the integral homogeneous coordinate ring of $Z$ is the homogeneous graph ideal. The checker uses $2\le m\le7$, since for $m\ge7$ one has $z\ge1$ and the smallest denominator under those conditions occurs at $m=7,z=1$.
+
+## The vertical plane image in dimension three
+
+Here $j=3,r=2$, with $Z$ an affine plane. If it does not pass through the coordinate origin, projecting its projective closure to $[A_1:\cdots:A_8]$ is a linear embedding of the entire projective plane. The proof from the mixed note then also applies at $l=2$, giving $e_2\ge6\cdot3^2$, in addition to $e_0=1,e_1\ge7\cdot3$.
+
+If $Z$ passes through the origin, write $a_i=sL_i(t)$ on a dense chart, with $t\in\mathbb P^1$ the direction and $s$ an affine scale. The $L_i$ are pairwise nonproportional linear forms on the direction line. In projective right coordinates the points
+$$
+ [b_i]=[(c-\vartheta_i)L_i(t)^{-3}]
+$$
+trace a line for each general $t$ as $c$ varies. Its Plücker coordinates, after cancelling the same factor from every pair, are
+$$
+ (\vartheta_i-\vartheta_j)\prod_{m\ne i,j} L_m(t)^3,\qquad i<j.
+$$
+These sections of $\mathcal O_{\mathbb P^1}(18)$ have no common zero. At a zero of $L_m$, omit $m$ in one of the pairs. They therefore give a nonconstant morphism to the Grassmannian with Plücker line bundle of degree 18. Infinitely many distinct lines sweep out a projective surface.
+
+For a general codimension-two linear subspace $\Lambda\subset\mathbb P^7$, the condition that the ruling meet $\Lambda$ is its Schubert hyperplane. Its pullback has degree 18 on the parameter line. Intersections count parameters with multiplicity, so no injectivity of the Grassmannian map, or uniqueness of ruling through a generic point, is used. A general $\Lambda$ avoids the finitely many limiting lines at the excluded parameter values, contains no general ruling line, and avoids the curve of points at $c=\infty$. For each counted $t$ the intersection then determines the line coordinate $c$. More explicitly choose three general linear forms in the $b_i$ and prescribe general affine values. Their projective ratios impose the two general linear equations for $\Lambda$. The remaining affine-scale requirement determines $s^3$ and gives three choices in characteristic zero. The resulting zero-dimensional general intersection thus has length $3\cdot18=54$, equal to the separable degree of the field extension generated by the three affine linear forms. One may see the intersection multiplicities directly by eliminating $c$ between two linear equations: their determinant is precisely the displayed Plücker section. A common base point, a whole ruling in $\Lambda$, or intersection entirely at $c=\infty$ is avoided by the general choices.
+
+Three generic right linear forms of weight $V$ and this field degree give $\delta_3\le V/54^{1/3}$. Indeed choose 54 ambient monomials independent over the field of those forms. They can be taken of ordinary degree at most 53: over that field successive total-degree spans strictly increase until they are the full finite extension, since a stabilized span containing 1 is closed under all generators. Multiplying them by monomials in the three forms proves the uniform leading Hilbert coefficient $54/V^3$.
+
+## Certified interval
+
+The exact verifier keeps the old generic and case-specific alternatives, so the improvements above may only lower the bound. Here $k=3$. Use `python3 -B abc_octic_cube_one_tenth_check.py` with `abc_octic_square_cubic_surface_check.py` alongside. The calculation also checks the relaxed cells above the original endpoint so the full-range saving can be read directly.
+
+| Cube interval for $\log_X q$ | Cell width | Largest upper-rounded exponent |
+|---|---:|---:|
+| 1.585–1.590 | 0.0001 | 0.99989057 |
+| 1.590–1.601 | 0.001 | 0.99925320 |
+| 1.601–1.630 | 0.001 | 0.99724682 |
+| 1.630–1.840 | 0.001 | 0.99282147 |
+
+The earlier cubic note covers $q$ above this table with exponent $0.996$. Thus for any fixed $C>0$ the number of inputs with $Q_3\ge CX^{1.585}$ is $O_C(X^{0.99995})$. Combining $Q_2=o_{\rm prob}(c^{3.155})$ and $|h|\le S_1Q_2^2Q_3$ gives $S_1/c^{8-2(3.155)-1.585}=S_1/c^{0.105}\to\infty$ in probability. The less numerically tight endpoint $1.59$ already gives the round simple-prime exponent $0.10$.
+
+At the round exponent $0.1$, the cubic exceptional exponent may be taken to be $0.9995$ by the last three rows. The square calculation peaks at $0.99973050$ for the interval starting at $3.155$, then the earlier tail from $3.175$ has exponent $0.999$. Consequently for each fixed $A>0$ the number of shell inputs with $S_1\le A c^{0.1}$ is $O_A(X^{0.9998})$.
