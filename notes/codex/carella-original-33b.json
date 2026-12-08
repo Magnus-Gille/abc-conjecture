@@ -1,0 +1,18 @@
+{
+  "ceiling": 33000000000,
+  "coarse_cap": 31,
+  "counters": {
+    "cores_scanned": 48828124,
+    "proxy_lower_convergents": 322004238,
+    "proxy_exact_windows": 48928,
+    "proxy_smooth_windows": 16036,
+    "hits": 3321
+  },
+  "sorted_primitive_candidates_sha256": "860b51d7dacf200627aed00e7c4f4e6a2e5b0279e6be17d4e6d2beb5707a8b7c",
+  "rejected": {
+    "smoothness": 3268,
+    "omega": 0,
+    "both": 53
+  },
+  "carella_hits": []
+}

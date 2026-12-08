@@ -1,0 +1,13 @@
+# New exceptional counts and elliptic orbit results
+
+For primitive \(a+b=c\le X\) with \(\operatorname{rad}(abc)\le c\), the upper count exponent has fallen from \(0.570\) to \(0.569\). A rational-slope spacing estimate uses both a real interval and a divisor of the opposite coordinate. Exact replay verifies the old 39,899-node tree and 4,972 replacement leaves. The independent small-integer check tested 51,938 spacings. [Argument and executable certificate](../notes/codex/exceptional-count-569-1000.md)
+
+For \(a,b,c\) all squares, the exponent is \(1/4\). For any pair of ordinary coordinates whose product has parity kernel \(X^{o(1)}\), the exponent is \(1/2\), with no kernel restriction on the third coordinate. Exhaustive enumeration through root hypotenuse ten million found 775 primitive Pythagorean triples meeting the radical condition. [Conic argument and check](../notes/codex/counting-exceptions-by-squarefree-kernels.md)
+
+In the general \(2,3,6\) signature the real height and finite-place separation on a Mordell curve give a further bound averaged over quadratic 3-class groups. In an exact valuation box the cost beyond its fixed labels is at most \(\max(0,7/12-Z)/6\) in the exponent, for \(Z=\log_Y|A^3B^2C|\). [Spherical packing and class group calculation](../notes/codex/averaging-the-square-cube-sixth-signature.md)
+
+Two further orbit and support results are available for review. At a positive proportion of prime indices \(n\equiv5\bmod6\) on a fixed Mordell curve, all varying inert prime factors exceed a constant times \(n\log n\), and the split factors exceed a constant times \(n^2\log n\). An infinite subsequence improves the inert cutoff using a covering of residue classes. For variable repeated-prime supports, many fixed-deficit triples with witnesses of bounded size force many disjoint sets of primes carrying positive valuation excess. [Mordell prime factors](../notes/codex/prime-factors-at-inert-mordell-indices.md) · [Variable prime supports](../notes/codex/adaptive-repeated-prime-supports.md)
+
+The 53-smooth band above \(10^{12}\) has already yielded three original-cutoff hits, with bases 1138495863047, 1348553781413 and 1519208472307. The disjoint 59-smooth band through 2513675041637 has also started. Its 3,125 independently counted blocks cover 80,643,628,291 cores. Both searches are in progress at this handoff.
+
+Native Sol/high leaves assisted with the estimates and independent arithmetic checks. The model and effort were requested, with actual runtime settings independently unobserved. The \(0.569\) proof overlay, 3,125-way core partition, legacy scanner and new 128-bit inclusive endpoint passed separate local checks. No unrestricted proof or disproof has been established.

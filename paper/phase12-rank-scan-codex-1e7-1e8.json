@@ -1,0 +1,61 @@
+{
+  "A_H": {
+    "2": 0
+  },
+  "B_contribution": 0.0,
+  "algorithm": "level-first-residue-v1",
+  "diagnostics": {
+    "candidate_visits": 44999991,
+    "distinct_candidates_tested": 22500000,
+    "prime_candidates": 2548163
+  },
+  "per_level_counts": {
+    "14": 1,
+    "4": 1,
+    "5": 2
+  },
+  "range": [
+    10000000,
+    100000000
+  ],
+  "records": [
+    {
+      "chi": 1,
+      "j": 14,
+      "k": 126,
+      "leg3": 1,
+      "p": 16515073,
+      "v2_p_minus_chi": 18,
+      "v_p": 1
+    },
+    {
+      "chi": 1,
+      "j": 5,
+      "k": 98521,
+      "leg3": -1,
+      "p": 25221377,
+      "v2_p_minus_chi": 8,
+      "v_p": 1
+    },
+    {
+      "chi": -1,
+      "j": 5,
+      "k": 115919,
+      "leg3": -1,
+      "p": 29675263,
+      "v2_p_minus_chi": 8,
+      "v_p": 1
+    },
+    {
+      "chi": 1,
+      "j": 4,
+      "k": 692291,
+      "leg3": -1,
+      "p": 88613249,
+      "v2_p_minus_chi": 7,
+      "v_p": 1
+    }
+  ],
+  "schema_version": 2,
+  "total": 4
+}

@@ -10,3 +10,7 @@ paper/main.pdf
 
 # local-only outreach material — never publish
 uncommitted/
+
+# external input packages and runner lock files
+/input/
+notes/codex/carella-*/.lock

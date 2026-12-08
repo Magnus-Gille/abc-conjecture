@@ -1,0 +1,84 @@
+{
+  "A_H": {
+    "2": 0
+  },
+  "B": 0,
+  "algorithm": "level-first-residue-v1",
+  "candidate_visits": 4499997,
+  "depth_hits": [],
+  "distinct_candidates_tested": 2250000,
+  "limit": 10000000,
+  "lower": 1000000,
+  "per_level": {
+    "6": [
+      2030591
+    ],
+    "10": [
+      4087807
+    ],
+    "12": [
+      2981887,
+      8814593
+    ],
+    "17": [
+      7340033
+    ]
+  },
+  "per_level_counts": {
+    "6": 1,
+    "10": 1,
+    "12": 2,
+    "17": 1
+  },
+  "prime_candidates": 292992,
+  "record_count": 5,
+  "records": [
+    {
+      "chi": -1,
+      "j": 6,
+      "k": 3966,
+      "p": 2030591,
+      "three_symbol": 1,
+      "two_depth": 10,
+      "valuation": 1
+    },
+    {
+      "chi": -1,
+      "j": 12,
+      "k": 91,
+      "p": 2981887,
+      "three_symbol": -1,
+      "two_depth": 15,
+      "valuation": 1
+    },
+    {
+      "chi": -1,
+      "j": 10,
+      "k": 499,
+      "p": 4087807,
+      "three_symbol": -1,
+      "two_depth": 13,
+      "valuation": 1
+    },
+    {
+      "chi": 1,
+      "j": 17,
+      "k": 7,
+      "p": 7340033,
+      "three_symbol": -1,
+      "two_depth": 20,
+      "valuation": 1
+    },
+    {
+      "chi": 1,
+      "j": 12,
+      "k": 269,
+      "p": 8814593,
+      "three_symbol": -1,
+      "two_depth": 15,
+      "valuation": 1
+    }
+  ],
+  "schema_version": 1
+}
+

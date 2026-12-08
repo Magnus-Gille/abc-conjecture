@@ -1,0 +1,9 @@
+support_bounds	264000001	264500000	1000000000000
+columns	m	p	a	c	radical
+squarefree_supports_gt_1	303964
+fifth_power_free_m_gt_1	74376928
+cores_scanned	74376928
+proxy_lower_convergents	619723163
+proxy_in_window	3445
+proxy_prime_in_window	178
+hits	0

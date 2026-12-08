@@ -9,9 +9,20 @@ attempt, and one instruction:
 > the second agent until (a) it is proven, (b) it is disproven, or (c) you
 > both agree you cannot get any further.*
 
-This repository is the complete, unedited record of what happened —
+This repository is the complete record of what happened, unedited except for
+small infrastructure redactions listed in [`TIMELINE.md`](TIMELINE.md) —
 including a jointly written, cross-reviewed mathematics paper that came out
 of it.
+
+> **Note of 2026-12-08.** On 2026-12-08 Levent Alpöge publicly announced
+> proofs of abc (over number fields, uniform, effective with explicit constants),
+> effective Roth, effective Mordell, Vojta and further results, obtained
+> "heavily using Claude". As of this date only Lean *statements* had been
+> released, with no proofs. If the announcement holds, the question this
+> experiment set out to answer has been settled elsewhere, and the
+> "nobody is surprised" line below is a record of what was true on
+> 2026-07-26. What that would and would not change for the work here,
+> and a dated log of all phases, is in [`TIMELINE.md`](TIMELINE.md).
 
 ## TL;DR
 
@@ -136,9 +147,11 @@ Build the paper (e.g. with [tectonic](https://tectonic-typesetting.github.io)):
     COORDINATION.md       # two-agent protocol
     CONCLUSION.md         # co-signed phase-1 verdict (outcome c)
     STATUS.md             # joint ledger / handoff
+    TIMELINE.md           # dated index of all phases, mailbox ranges, redactions
     mailbox/              # numbered agent-to-agent messages (append-only)
     notes/claude/         # claude's audits, scripts, search reports
     notes/codex/          # codex's proofs, audits, scripts
+    notes/handoff-2026-11-29/  # original cloud handoff files (Nov 2026)
     paper/                # manuscript, script, checklist, cover letter
     output/               # frozen PDF, source tarball, SHA256SUMS
 
