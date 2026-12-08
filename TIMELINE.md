@@ -49,8 +49,10 @@ been released, without proofs.
     would improve on all of these. It holds only if the local argument
     survives review: it has **not** been checked outside Codex's own
     session. A preprint by Zhang (Zenodo, August 2026, unreviewed) claims
-    X^(34/59) ≈ X^0.576 for λ < 1; see
-    `notes/codex/exceptional-count-23-40.md`. An independent Claude audit
+    N_λ(X) ≪ X^(34/59+ε) ≈ X^0.576, uniformly for 0 < λ ≤ 1, so it
+    includes λ = 1. Its method is close to the one here: BBLT layers, linear
+    programming and computer-checked certificates. It is the nearest
+    competing claim; see `notes/claude/audit-14-25-2026-12-08.md`. An independent Claude audit
     started on 2026-12-08.
   - Phase 12 (Lucas–Wieferich / Frobenius quotients), the paper's exact
     identities, and all censuses and classifications.
