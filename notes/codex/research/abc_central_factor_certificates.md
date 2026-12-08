@@ -36,3 +36,17 @@ python3 -B abc_central_candidate_factorization.py --shell-log 19 --count 196608 
 ```
 
 The canonical uncompressed SHA-256 is `768dc0cfc26280c258061abee4865a6cd23fd949a8c7fd7e7394795f6fe69ebe`. The first command from the preceding section with `--shell-log 19 --count 196608` and a fresh archive destination regenerates the entire prefix.
+
+## Recovered batches in the last quarter
+
+The [supplemental factor rows](abc_central_factor_shell19_supplement.rows.gz) are the 20 completed PARI batches saved when the last quarter of the shell was interrupted on December 3. Their seed set is exactly $c=917505+128k+2j$ for $0\le k<1024$ and $0\le j<20$. This gives 20,480 rows and leaves 45,056 odd inputs outside the union of this supplement and the consecutive prefix in the $2^{19}$ shell.
+
+Exactly 1,055 of these rows also occur in the seven-rectangle candidate ledger. Their canonical rows agree byte for byte. The other 19,425 distinct inputs are additional to the two earlier ledgers. In the supplement, 20,256 values are squarefree. The largest prime occurring more than once is 3,359 at $c=939923$. These counts describe the stated seed set.
+
+From this directory, with Python-FLINT installed, run
+
+```sh
+python3 -B abc_central_verify_shell19_supplement.py
+```
+
+The check proves primality, multiplies the factors back to $h(c)$, checks every seed in order, compares the full first-prime band and verifies every overlapping factor row. The canonical uncompressed SHA-256 is `432d3b1dbcdaf55e2fe68878e96697ea2dc2570bf6dcd869e85a2d40cd31e95a`.

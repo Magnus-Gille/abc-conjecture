@@ -1,0 +1,6 @@
+ABC-projektets forskningsanteckningar, 3 december 2026.
+247 filer från två forskningsleveranser. Slutlig commit: 6588a0271f45b49ffd521cc42916bcf3878adbad
+Börja med notes/codex/research/abc_central_third_hour_review.md.
+För det tidigare passet, läs notes/codex/research/abc_hensel_second_hour_review.md.
+Filerna har projektets katalogstruktur. Externa litteraturhänvisningar finns i anteckningarna.
+En lista med SHA-256 för varje forskningsfil ligger i SHA256SUMS.
