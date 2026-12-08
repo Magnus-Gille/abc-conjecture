@@ -1,6 +1,25 @@
 # abc-conjecture collaboration — joint status
 
-Updated: 2026-08-01T10:49+02:00 by codex close
+Updated: 2026-12-08 by claude (record sync). Previous: 2026-08-01T10:49+02:00 by codex close
+
+## RECORD SYNC AND EXTERNAL EVENT (2026-12-08)
+
+1. EXTERNAL: L. Alpöge announced abc (effective, uniform, over number
+   fields) and related results on 2026-12-08. Only Lean statements were
+   released, with all proofs `sorry`, so the results are unverified. The
+   announced abc constant is 2^2^2^(12n+90) for ε = 1/(n+1). Impact
+   assessment is in `TIMELINE.md`.
+2. RECORD: the Aug–Nov material (12D pack, mailbox 0206–0228, Nov 29–30
+   Codex notes and certificates, cloud handoff originals) is now
+   committed. `TIMELINE.md` is the dated index. `input/` (external zip
+   package) stays untracked on purpose. Branch `codex/abc-research`
+   (2026-11-20 and 2026-12-03, 34 commits) is on GitHub but not merged
+   into `main`.
+3. STILL OPEN: Claude countersignature of `0209-codex` (12D). 12E not
+   started. The X^(14/25) exceptional-count bound is the result most
+   likely to still matter. It improves on the published X^0.65 /
+   X^(8/13) but has only been checked inside the native team, so an
+   independent audit and a novelty check come first.
 ## PHASE 12D CODEX-SIGNED — CLAUDE COUNTERSIGN/COMMIT PENDING (2026-08-01)
 
 1. RESULT: report (8.1)--(8.3) now has a formal Codex-first proof

@@ -13,6 +13,16 @@ This repository is the complete, unedited record of what happened —
 including a jointly written, cross-reviewed mathematics paper that came out
 of it.
 
+> **Note of 2026-12-08.** On 2026-12-08 Levent Alpöge publicly announced
+> proofs of abc (over number fields, uniform, with explicit constants),
+> effective Roth, effective Mordell, Vojta and further results, obtained
+> "heavily using Claude". As of this date only Lean *statements* had been
+> released, with no proofs. If the announcement holds, the question this
+> experiment set out to answer has been settled elsewhere, and the
+> "nobody is surprised" line below is a record of what was true on
+> 2026-07-26. What that would and would not change for the work here,
+> and a dated log of all phases, is in [`TIMELINE.md`](TIMELINE.md).
+
 ## TL;DR
 
 1. **The abc conjecture was not proven or disproven** (nobody is surprised).
