@@ -1,0 +1,15 @@
+{
+  "binary_sha256": "3d9341dc521637e9bf83fca408ce97757c44fe1b3a19d13232ca00eb5ad3f306",
+  "cap": 53,
+  "ceiling": 1881316111481,
+  "exclusive_lower": 1000000000000,
+  "format": 2,
+  "omega": 11,
+  "prefix_length": 4,
+  "prefix_primes_descending": [
+    53,
+    47,
+    43,
+    41
+  ]
+}

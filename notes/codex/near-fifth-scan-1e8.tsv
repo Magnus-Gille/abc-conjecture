@@ -1,0 +1,408 @@
+bounds	1	2000000	1000000000000
+columns	m	p	a	c	radical
+hit	8	3	2	256	2
+hit	12	263	160	1258291200000	30
+hit	33	163	81	115063885233	33
+hit	48	13	6	373248	6
+hit	104	1844897	728728	21372760702517541771278775222272	2002
+hit	124	1951	744	28267432441675776	186
+hit	10800	173	27	154968195600	30
+hit	114300	49836793	4852224	307432968401638839085632681445372723200	49530
+fifth_power_free_m_gt_1	1928775
+cores_scanned	1928775
+lower_convergents	21722793
+in_window	423777
+prime_in_window	64456
+hits	8
+bounds	2000001	4000000	1000000000000
+columns	m	p	a	c	radical
+fifth_power_free_m_gt_1	1928776
+cores_scanned	1928776
+lower_convergents	21656473
+in_window	304501
+prime_in_window	48251
+hits	0
+bounds	4000001	6000000	1000000000000
+columns	m	p	a	c	radical
+fifth_power_free_m_gt_1	1928773
+cores_scanned	1928773
+lower_convergents	21385135
+in_window	279370
+prime_in_window	36409
+hits	0
+bounds	6000001	8000000	1000000000000
+columns	m	p	a	c	radical
+fifth_power_free_m_gt_1	1928774
+cores_scanned	1928774
+lower_convergents	21395205
+in_window	263999
+prime_in_window	44852
+hits	0
+bounds	8000001	10000000	1000000000000
+columns	m	p	a	c	radical
+fifth_power_free_m_gt_1	1928775
+cores_scanned	1928775
+lower_convergents	21241412
+in_window	242148
+prime_in_window	28908
+hits	0
+bounds	10000001	12000000	1000000000000
+columns	m	p	a	c	radical
+fifth_power_free_m_gt_1	1928777
+cores_scanned	1928777
+lower_convergents	21387603
+in_window	236766
+prime_in_window	28609
+hits	0
+bounds	12000001	14000000	1000000000000
+columns	m	p	a	c	radical
+fifth_power_free_m_gt_1	1928775
+cores_scanned	1928775
+lower_convergents	21533373
+in_window	214890
+prime_in_window	32625
+hits	0
+bounds	14000001	16000000	1000000000000
+columns	m	p	a	c	radical
+fifth_power_free_m_gt_1	1928773
+cores_scanned	1928773
+lower_convergents	20958931
+in_window	222882
+prime_in_window	25885
+hits	0
+bounds	16000001	18000000	1000000000000
+columns	m	p	a	c	radical
+fifth_power_free_m_gt_1	1928775
+cores_scanned	1928775
+lower_convergents	21094757
+in_window	218054
+prime_in_window	28073
+hits	0
+bounds	18000001	20000000	1000000000000
+columns	m	p	a	c	radical
+fifth_power_free_m_gt_1	1928774
+cores_scanned	1928774
+lower_convergents	21779163
+in_window	199773
+prime_in_window	23720
+hits	0
+bounds	20000001	22000000	1000000000000
+columns	m	p	a	c	radical
+fifth_power_free_m_gt_1	1928775
+cores_scanned	1928775
+lower_convergents	20697209
+in_window	211026
+prime_in_window	45288
+hits	0
+bounds	22000001	24000000	1000000000000
+columns	m	p	a	c	radical
+fifth_power_free_m_gt_1	1928775
+cores_scanned	1928775
+lower_convergents	21769184
+in_window	191286
+prime_in_window	31452
+hits	0
+bounds	24000001	26000000	1000000000000
+columns	m	p	a	c	radical
+fifth_power_free_m_gt_1	1928774
+cores_scanned	1928774
+lower_convergents	20589155
+in_window	207152
+prime_in_window	23221
+hits	0
+bounds	26000001	28000000	1000000000000
+columns	m	p	a	c	radical
+fifth_power_free_m_gt_1	1928774
+cores_scanned	1928774
+lower_convergents	21806664
+in_window	186475
+prime_in_window	27835
+hits	0
+bounds	28000001	30000000	1000000000000
+columns	m	p	a	c	radical
+fifth_power_free_m_gt_1	1928774
+cores_scanned	1928774
+lower_convergents	20444238
+in_window	201582
+prime_in_window	48174
+hits	0
+bounds	30000001	32000000	1000000000000
+columns	m	p	a	c	radical
+fifth_power_free_m_gt_1	1928776
+cores_scanned	1928776
+lower_convergents	21611318
+in_window	182354
+prime_in_window	21440
+hits	0
+bounds	32000001	34000000	1000000000000
+columns	m	p	a	c	radical
+fifth_power_free_m_gt_1	1928774
+cores_scanned	1928774
+lower_convergents	20853173
+in_window	199484
+prime_in_window	22460
+hits	0
+bounds	34000001	36000000	1000000000000
+columns	m	p	a	c	radical
+fifth_power_free_m_gt_1	1928774
+cores_scanned	1928774
+lower_convergents	21016353
+in_window	172866
+prime_in_window	24088
+hits	0
+bounds	36000001	38000000	1000000000000
+columns	m	p	a	c	radical
+fifth_power_free_m_gt_1	1928777
+cores_scanned	1928777
+lower_convergents	21804386
+in_window	176600
+prime_in_window	22869
+hits	0
+bounds	38000001	40000000	1000000000000
+columns	m	p	a	c	radical
+fifth_power_free_m_gt_1	1928773
+cores_scanned	1928773
+lower_convergents	20368340
+in_window	195024
+prime_in_window	19984
+hits	0
+bounds	40000001	42000000	1000000000000
+columns	m	p	a	c	radical
+fifth_power_free_m_gt_1	1928777
+cores_scanned	1928777
+lower_convergents	21120912
+in_window	166376
+prime_in_window	21475
+hits	0
+bounds	42000001	44000000	1000000000000
+columns	m	p	a	c	radical
+fifth_power_free_m_gt_1	1928773
+cores_scanned	1928773
+lower_convergents	21830738
+in_window	172054
+prime_in_window	31555
+hits	0
+bounds	44000001	46000000	1000000000000
+columns	m	p	a	c	radical
+fifth_power_free_m_gt_1	1928775
+cores_scanned	1928775
+lower_convergents	20470442
+in_window	193724
+prime_in_window	18618
+hits	0
+bounds	46000001	48000000	1000000000000
+columns	m	p	a	c	radical
+fifth_power_free_m_gt_1	1928776
+cores_scanned	1928776
+lower_convergents	20776048
+in_window	162585
+prime_in_window	24881
+hits	0
+bounds	48000001	50000000	1000000000000
+columns	m	p	a	c	radical
+fifth_power_free_m_gt_1	1928773
+cores_scanned	1928773
+lower_convergents	21745124
+in_window	165238
+prime_in_window	20756
+hits	0
+bounds	50000001	52000000	1000000000000
+columns	m	p	a	c	radical
+fifth_power_free_m_gt_1	1928775
+cores_scanned	1928775
+lower_convergents	21554850
+in_window	160422
+prime_in_window	20829
+hits	0
+bounds	52000001	54000000	1000000000000
+columns	m	p	a	c	radical
+fifth_power_free_m_gt_1	1928776
+cores_scanned	1928776
+lower_convergents	19933048
+in_window	190300
+prime_in_window	18988
+hits	0
+bounds	54000001	56000000	1000000000000
+columns	m	p	a	c	radical
+fifth_power_free_m_gt_1	1928775
+cores_scanned	1928775
+lower_convergents	21153526
+in_window	159230
+prime_in_window	18228
+hits	0
+bounds	56000001	58000000	1000000000000
+columns	m	p	a	c	radical
+fifth_power_free_m_gt_1	1928772
+cores_scanned	1928772
+lower_convergents	21654822
+in_window	163791
+prime_in_window	32152
+hits	0
+bounds	58000001	60000000	1000000000000
+columns	m	p	a	c	radical
+fifth_power_free_m_gt_1	1928777
+cores_scanned	1928777
+lower_convergents	21544420
+in_window	151878
+prime_in_window	19397
+hits	0
+bounds	60000001	62000000	1000000000000
+columns	m	p	a	c	radical
+fifth_power_free_m_gt_1	1928775
+cores_scanned	1928775
+lower_convergents	19820741
+in_window	189236
+prime_in_window	17044
+hits	0
+bounds	62000001	64000000	1000000000000
+columns	m	p	a	c	radical
+fifth_power_free_m_gt_1	1928773
+cores_scanned	1928773
+lower_convergents	21034167
+in_window	154631
+prime_in_window	22872
+hits	0
+bounds	64000001	66000000	1000000000000
+columns	m	p	a	c	radical
+fifth_power_free_m_gt_1	1928775
+cores_scanned	1928775
+lower_convergents	21602376
+in_window	156859
+prime_in_window	28351
+hits	0
+bounds	66000001	68000000	1000000000000
+columns	m	p	a	c	radical
+fifth_power_free_m_gt_1	1928774
+cores_scanned	1928774
+lower_convergents	21758980
+in_window	152960
+prime_in_window	18035
+hits	0
+bounds	68000001	70000000	1000000000000
+columns	m	p	a	c	radical
+fifth_power_free_m_gt_1	1928776
+cores_scanned	1928776
+lower_convergents	20032518
+in_window	188175
+prime_in_window	64154
+hits	0
+bounds	70000001	72000000	1000000000000
+columns	m	p	a	c	radical
+fifth_power_free_m_gt_1	1928772
+cores_scanned	1928772
+lower_convergents	20534147
+in_window	147483
+prime_in_window	20509
+hits	0
+bounds	72000001	74000000	1000000000000
+columns	m	p	a	c	radical
+fifth_power_free_m_gt_1	1928776
+cores_scanned	1928776
+lower_convergents	21138307
+in_window	147654
+prime_in_window	17339
+hits	0
+bounds	74000001	76000000	1000000000000
+columns	m	p	a	c	radical
+fifth_power_free_m_gt_1	1928775
+cores_scanned	1928775
+lower_convergents	21752833
+in_window	157973
+prime_in_window	22164
+hits	0
+bounds	76000001	78000000	1000000000000
+columns	m	p	a	c	radical
+fifth_power_free_m_gt_1	1928774
+cores_scanned	1928774
+lower_convergents	21696227
+in_window	145326
+prime_in_window	19902
+hits	0
+bounds	78000001	80000000	1000000000000
+columns	m	p	a	c	radical
+fifth_power_free_m_gt_1	1928776
+cores_scanned	1928776
+lower_convergents	19868615
+in_window	187812
+prime_in_window	15862
+hits	0
+bounds	80000001	82000000	1000000000000
+columns	m	p	a	c	radical
+fifth_power_free_m_gt_1	1928775
+cores_scanned	1928775
+lower_convergents	20396240
+in_window	143766
+prime_in_window	18902
+hits	0
+bounds	82000001	84000000	1000000000000
+columns	m	p	a	c	radical
+fifth_power_free_m_gt_1	1928774
+cores_scanned	1928774
+lower_convergents	21272831
+in_window	145049
+prime_in_window	18510
+hits	0
+bounds	84000001	86000000	1000000000000
+columns	m	p	a	c	radical
+fifth_power_free_m_gt_1	1928775
+cores_scanned	1928775
+lower_convergents	21504606
+in_window	150443
+prime_in_window	18082
+hits	0
+bounds	86000001	88000000	1000000000000
+columns	m	p	a	c	radical
+fifth_power_free_m_gt_1	1928774
+cores_scanned	1928774
+lower_convergents	21824631
+in_window	145283
+prime_in_window	16866
+hits	0
+bounds	88000001	90000000	1000000000000
+columns	m	p	a	c	radical
+fifth_power_free_m_gt_1	1928776
+cores_scanned	1928776
+lower_convergents	20982544
+in_window	136430
+prime_in_window	18099
+hits	0
+bounds	90000001	92000000	1000000000000
+columns	m	p	a	c	radical
+fifth_power_free_m_gt_1	1928776
+cores_scanned	1928776
+lower_convergents	19533938
+in_window	188907
+prime_in_window	15621
+hits	0
+bounds	92000001	94000000	1000000000000
+columns	m	p	a	c	radical
+fifth_power_free_m_gt_1	1928774
+cores_scanned	1928774
+lower_convergents	20759128
+in_window	140421
+prime_in_window	19352
+hits	0
+bounds	94000001	96000000	1000000000000
+columns	m	p	a	c	radical
+fifth_power_free_m_gt_1	1928776
+cores_scanned	1928776
+lower_convergents	21122572
+in_window	141031
+prime_in_window	17479
+hits	0
+bounds	96000001	98000000	1000000000000
+columns	m	p	a	c	radical
+fifth_power_free_m_gt_1	1928773
+cores_scanned	1928773
+lower_convergents	21874678
+in_window	148617
+prime_in_window	31197
+hits	0
+bounds	98000001	100000000	1000000000000
+columns	m	p	a	c	radical
+fifth_power_free_m_gt_1	1928775
+cores_scanned	1928775
+lower_convergents	21649206
+in_window	142380
+prime_in_window	16884
+hits	0

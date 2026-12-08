@@ -49,7 +49,6 @@ def check(p):
     q2 = ((pow(2, p - 1, p2) - 1) // p) % p
     if chi == 1:
         # H_{2r+1} prefix sums with weight (-2)^r
-        inv = [0] * (p)  # inverses on demand
         H = 0
         acc = 0
         w = 1

@@ -1,0 +1,25 @@
+# Handoff for the rational abc conjecture, 2026-11-29
+
+## Result of the audit of Carella v3
+
+Source: user-supplied screenshots of N. A. Carella, *Note on the Exceptional Set in the ABC Conjecture*, arXiv:2608.16764v3, especially (3.5)–(3.8), (3.18), (4.11), (4.35), (4.42) and (5.3)–(5.10). https://arxiv.org/abs/2608.16764v3
+
+Let L = log log x, y = x^(1/(7L)), h = x^(3/5), and K = floor(L+3 sqrt(L)). Write P(n) for the largest prime factor, omega(n) for the number of distinct prime factors and rad(n) for their product. The left hand side of (4.42) counts exactly those integers in (x,x+h] with P(n) <= y and omega(n) <= K. The claimed lower bound has size x^(3/5-o(1)), since the paper's Dickman estimate gives -log rho(7L) = O(L log L) = o(log x).
+
+For any such n throughout [1,2x], its radical r satisfies r <= y^K <= x^((1+3/sqrt(L))/7). For fixed r the list of primes is fixed and each exponent in n is at most log(2x)/log 2. There are at most (1+log(2x)/log 2)^K = exp(O(L^2)) = x^o(1) exponent lists. Counting r as positive integers yields an upper bound of x^(1/7+o(1)) in the entire interval [1,2x]. As 1/7 < 3/5, this contradicts (4.42) even allowing the implied constant in its lower bound. No prime distribution or uniform error estimate is needed for the upper bound.
+
+Independent check: write n=d*m^2 with d squarefree. If rad(n)<=D, then d<=D, so the global count below 2x is at most sqrt(2x) times sum_{d<=D} d^(-1/2), which is O(sqrt(xD)). For D=x^(1/7+o(1)) even this weaker upper bound is x^(4/7+o(1)), again smaller than the claimed lower bound.
+
+The independent issues at (4.11) and (4.35) help pinpoint the breakdown. The range in (4.11) is u=o(log log y). For u=7L one has log log y=L-log(7L), so the ratio tends to 7. At (4.35) the coefficient of p^(-2s) must be z for the series weighted by z^omega(n). The printed (1-p^(-s))^(-z) gives z(z+1)/2. The correct local factor is 1+z*p^(-s)/(1-p^(-s)).
+
+In §5, set x=p^5, b=x, a=c-b. Given a candidate c, p>y guarantees primitivity. The elementary chain rad(abc)<=a*p*rad(c)<=x^(33/35+o(1)) is valid under the candidate conditions. Infinite success would disprove abc for each fixed 0<epsilon<2/33 by making c/rad(abc)^(1+epsilon) unbounded. The false positive-density claim supplies the candidates in the proposed proof. The possibility of an infinite sparse sequence remains undecided. For primes Y<p<=2Y the windows (p^5,p^5+p^3] are disjoint. Uniformly in the block each candidate has radical <=Y^(5/7+o(1)) and O(log log Y) distinct primes. The same counting proof bounds the number of qualifying primes in the block by Y^(5/7+o(1)); this is a vanishing proportion by the prime number theorem. Also §6's inference from nonemptiness to divergence of the number in each moving window needs further justification.
+
+## Instructions for a reader using the other notes
+
+The eight accompanying notes preserve exploratory proofs and their hypotheses. Their reductions and exponent-one examples provide no estimate resolving rational abc. No claim to priority or to independent peer review is made. The exact integer checks apply only to the individual certificates and polynomial identities tested. The second supplied preprint arXiv:2611.05217v1 has no verified assessment in this handoff.
+
+The degree-8640 note gives the reduction to positive primitive R^3+T^2=Z^5. The directly constructed large values of M/N, for M=Z^5 and N=rad(RTZ), establish endpoint savings. A disproof requires an infinite sequence with log(M/N) >= delta*log M for a single fixed delta>0. A proof via the reduction would require a uniform bound M <= C(epsilon) N^(1+epsilon) for every epsilon>0. Neither a density-one statement nor examples at finitely many local places supply such a bound.
+
+Earlier work to locate and recheck in the history of the research branch includes the reported degree-540 transfer, fixed-prime-support finiteness via superelliptic equations, counting by twists and ranks, the dyadic estimates on rad(2^n +/- 1), and the determinant sieve for repeated square factors. The historical notes also discuss a geometric degree obstruction, fixed squareclasses and Faltings, the associated Frey curve and rotations of definite binary quadratic forms. These items are pointers for retrieval, with no assertion that the current repository tip or the supporting proofs have been rechecked. The last recorded remote location in the research session was Magnus-Gille/abc-conjecture, branch codex/abc-research, commit cc5a89c. The current remote state has not been verified.
+
+The three concrete certificate checks returned the following exact results in this session. The first has a 783-digit value of M and certified M/N greater than 1.774946. The second has 1475 digits in M and its scaled lower bound, rounded down in millionths, is 2033760. Its unit residues at 29, 13 and 19 are 14, 6 and 15. The larger exact-valuation example returns unit residues 21, 4 and 15. The homogeneous base identities also passed at all 61 inputs (u,1) for 0 <= u <= 60, sufficient by their degree bound. Run `node check-examples.js` in this folder to reproduce the checks.

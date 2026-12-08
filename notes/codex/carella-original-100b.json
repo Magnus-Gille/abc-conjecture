@@ -1,0 +1,27 @@
+{
+  "ceiling": 100000000000,
+  "coarse_cap": 41,
+  "counters": {
+    "cores_scanned": 1220702718,
+    "proxy_lower_convergents": 7113557768,
+    "proxy_exact_windows": 171942,
+    "proxy_smooth_windows": 59836,
+    "hits": 10881
+  },
+  "sorted_primitive_candidates_sha256": "7d3a24ef65ce5d5f69b5f0ecd1267bb3f9a71fbc94d1efef56221db82606eeef",
+  "rejected": {
+    "smoothness": 10010,
+    "omega": 0,
+    "both": 870
+  },
+  "carella_hits": [
+    {
+      "p": 92057916751,
+      "c": 6611586944710973671330447256689161911968752277279474944,
+      "gap": 11319568213162915962249246766193,
+      "largest_prime": 41,
+      "omega": 11,
+      "radical": 2098277679498
+    }
+  ]
+}

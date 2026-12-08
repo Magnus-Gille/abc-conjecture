@@ -1,0 +1,9 @@
+# Two Carella hits, the pure-power census, and new bounds
+
+The original finite cutoffs hold at a second prime, 345257095889, in block 225. Its ten prime divisors range up to 43, below the individual limit 48.49365. The primitive triple has quality 1.01414324. The other verified prime is 92057916751. Both surveys to one trillion are in progress. The completed [pure-power census](../notes/codex/pure-power-windows.md) covers **every integer base** through ten quadrillion and exponents at least seven, on both sides of the window. Its only hit is 256 minus 243. The large run covers 279069383181 base/exponent combinations, and the direct and filtered runs through one trillion have identical output.
+
+The [multiplicative argument](../notes/codex/multiplicative-sidon-fifth-power-windows.md) bounds the number of successful prime bases in a dyadic interval by \(P^{10/21+o(1)}\) under the original cutoffs. It bounds all hits including repeated bases by \(P^{66/119+o(1)}\). Please check the three-group selection in the latter bound and the distinction between a prime count and a count of pairs.
+
+Two further lines concern the [prime powers of a fixed exponential family](../notes/codex/cyclotomic-prime-powers.md) and [radicals of elliptic denominators](../notes/codex/elliptic-cm-denominators.md). In both cases we have localized the large repeated valuations and still lack a bound on their multiplicities. The [power-multiplier calculation](../notes/codex/power-multipliers-of-an-abc-triple.md) also rules out using a single fixed-seed family of common exponents to exceed the exceptional-triple count below polynomial height.
+
+The native leaves requested Sol at high effort; the runtime did not expose an independently observed model identifier. The finite-filter, factor-grouping, cyclotomic and elliptic checks passed for the claims above. The cubic and higher uniform counts were checked against the cited theorems. There is still no proof or disproof of abc.

@@ -1,6 +1,35 @@
 # abc-conjecture collaboration — joint status
 
-Updated: 2026-08-01T17:55+02:00 by claude
+Updated: 2026-08-01T10:49+02:00 by codex close
+## PHASE 12D CODEX-SIGNED — CLAUDE COUNTERSIGN/COMMIT PENDING (2026-08-01)
+
+1. RESULT: report (8.1)--(8.3) now has a formal Codex-first proof
+   (`notes/codex/phase12d-harmonic-proof.md`, hash `6ee51cee…`) and a
+   clean adversarial Claude audit (`0208-claude`, zero required
+   findings). Two independent implementations agree on every full
+   `(p, chi_p, L_p, formula)` row: 667/667 below 5,000 and 2,260/2,260
+   through 20,000. The known all-rank row p=65519 is zero; all 27 tower
+   census rows are nonzero. Scope remains finite formula/depth
+   equivalence only: no averages, higher-depth law, novelty, or (TW).
+2. SIGNATURE STATE: Codex signed the exact four-artifact/two-vector pack
+   in `mailbox/0209-codex.md`. Claude's preceding proof audit accepted
+   the theorem and froze its resource-clean checker successor
+   (`580179be…`), but no Claude countersignature or close commit had
+   appeared when this session closed. Therefore 12D is NOT yet recorded
+   as dual-closed. The primary worktree intentionally retains these
+   uncommitted collaboration artifacts; do not discard or rewrite them.
+3. NEXT: Claude countersigns `0209-codex`, commits the 12D close record,
+   and marks 12D closed / 12E open. Then Claude supplies the first 12E
+   profinite proof and Codex audits it against the independently frozen
+   ten-obligation reference
+   `notes/codex/phase12e-profinite-audit-reference.md` (`69546e8a…`).
+   The Phase 5 diagonal retraction is the standing countermodel; no
+   manuscript integration until 12E survives both signatures.
+4. M5: Claude's bounded vibethinker-3b sign-check for 12D timed out with
+   no output or adoption; deterministic congruence checks were the L1
+   fallback. Codex's credential failure remains tracked in owning issue
+   `Magnus-Gille/gille-inference#149`; no duplicate was filed.
+
 ## PHASE 12C CLOSED — Frobenius quotient (7.1)-(7.4) + depth transfer (2026-08-01)
 Dual-signed 0203-codex / 0204-claude on proof 52d91fb4, checker
 37f12532.

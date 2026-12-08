@@ -1,0 +1,40 @@
+# Prime factors at inert prime indices on a Mordell curve
+
+Fix \(E:y^2=x^3+B\) and a nontorsion rational point \(P\). Write \(nP=(A_n/D_n^2,C_n/D_n^3)\) in lowest terms. Set \(S=\{q:q\mid 6B D_6\}\). The conclusions below concern the rational prime factors \(q\notin S\) of \(A_n C_n D_n\), with \(n\) itself prime and \(n\equiv5\bmod6\). Call a prime split or inert according to its splitting in \(\mathbf Q(\zeta_3)\).
+
+* For a positive relative proportion of those indices, every inert \(q>c n\log n\) and every split \(q>c n^2\log n\), for an absolute \(c>0\). Replacing both thresholds by little-oh of their indicated orders gives relative density one.
+* There are infinitely many such indices for which the split threshold still holds, while every inert \(q\) exceeds a constant times
+\[
+ n\log n\,\frac{\log_2 n\,\log_4 n}{\log_3 n}.
+\]
+Here \(\log_j\) denotes the \(j\)-fold iterated logarithm. These statements exclude the smallest primes from the full support, regardless of valuation. Bounding the excess at the larger primes remains necessary for abc.
+
+## Reduction orders
+
+As in the [denominator argument](mordell-curve-small-prime-parts.md), the order of \(P\bmod q\) divides \(6n\), and it cannot divide 6 outside \(S\). Hence \(E(\mathbf F_q)\) has a point of order \(n\). At \(q\equiv2\bmod3\), cubing is bijective in the residue field, so counting solutions for each ordinate gives \(\#E(\mathbf F_q)=q+1\). Thus \(q=jn-1\), in fact \(6\mid j\).
+
+At \(q\equiv1\bmod3\), the automorphism \(\zeta:(x,y)\mapsto(\zeta_3x,y)\) is rational over \(\mathbf F_q\) and satisfies \(\zeta^2+\zeta+1=0\) in the endomorphism ring. The polynomial is irreducible modulo \(n\), so the point of order \(n\) and its \(\zeta\)-image generate all of \(E[n]\). In particular \(q\equiv1\bmod n\) by the Weil pairing and \(q\ge(n-1)^2\) by Hasse. The ordinary Frobenius commutes with \(\zeta\), and thus belongs to its quadratic field and to its maximal order \(\mathcal O=\mathbf Z[\zeta_3]\). Indeed the centralizer of this quadratic field in the elliptic endomorphism algebra is the field itself. Since Frobenius is the identity on \(E[n]\), its difference from one factors through the separable multiplication-by-\(n\) isogeny. The quotient also commutes with \(\zeta\), and is integral. Hence
+\[
+ q=N(1+n\beta),\qquad 0\ne\beta\in\mathcal O .
+\]
+This is the same CM reduction principle used for the [Gaussian family](elliptic-cm-denominators.md).
+
+## Sieve on the index
+
+For primes \(N\le n\le2N\), an inert candidate with \(q\le 2NL\) has \(j\ll L\). The sieve for the two linear polynomials \(n,jn-1\) gives \(O(N j/(\phi(j)\log^2 N))\) candidate pairs for each even \(j\ll\log N\). At odd primes dividing \(j\) the ratio of the local factor to the usual two-root factor is \((p-1)/(p-2)\), whose ratio to \(p/(p-1)\) has a convergent Euler product. Odd \(j\) gives an even value. The sum of \(j/\phi(j)\) through \(O(L)\) is \(O(L)\) by divisor expansion.
+
+For a split prime \(q\ll N^2 L\) the norm equation implies \(N\beta\ll L+1\). Write \(\beta=a+b\zeta_3\). Real \(\beta\) give integer squares. For \(b\ne0\) sieve \(n\) and \(1+(2a-b)n+(N\beta)n^2\), whose discriminant is \(-3b^2\). Outside \(6bN\beta\), the combined number of roots is three at split primes and one at inert primes, giving a density product \(O(1/\log^2 N)\) by Mertens in the two fixed progressions. At exceptional split primes the inflation is bounded by \(1+C/p\), for an absolute \(C\); at inert primes the root zero of the first polynomial is always present. Thus each \(\beta\) costs \(O(N/\log^2 N)\) times \(\prod_{p\mid bN\beta}(1+C/p)\), uniformly for \(L\ll\log N\). Both sieve bounds follow from the ordinary upper bound for sieving boundedly many residue classes in an interval, applied through a fixed small power of \(N\). The polynomial values counted as primes exceed the sieving threshold. [Tao and Teräväinen, sieve upper bound](https://doi.org/10.1112/jlms.12663)
+
+The inflation has bounded mean over the disk \(0<N\beta\ll L+1\), with \(b\ne0\). Use Cauchy–Schwarz to separate \(b,N\beta\). The squared weights have divisor expansions bounded by squarefree coefficients \(C_1^{\omega(d)}/d\). There are \(O(L/d)\) points with \(d\mid b\), since \(d\ll\sqrt L\). For the norm term only split exceptional primes need be retained. A squarefree product \(d\) of split primes dividing \(N\beta\) puts \(\beta\) in one of \(2^{\omega(d)}\) ideal lattices of norm \(d\). Nonzero vectors in such a lattice have squared length at least \(d\). Disk packing gives \(O(L/d)\) points per lattice for \(d\ll L\). The convergent series with terms \( (2C_1)^{\omega(d)}/d^2\) finishes the average. In the norm term one can omit all inert primes from the outset since they cause no inflation.
+
+The union of both types of candidate costs \(O((1+L)N/\log^2 N)\). The prime number theorem in the fixed progression \(5\bmod6\) gives the two density assertions on taking \(L=c'\log N\) with \(c'\) small, or \(L=o(\log N)\).
+
+## An infinite subsequence with a larger inert cutoff
+
+Ford–Maynard–Tao's theorem supplies classes modulo every prime through \(x\) leaving a set of order \(x/\log x\) survivors in \((x,y]\), where \(y\asymp x\log x\,\log_3 x/\log_2 x\). Its interval upper bound and global lower bound put a survivor at distance at least \(\delta y\) from both endpoints for some fixed \(\delta>0\). Use their parameter \(A=2,\ B_0=1\), choosing the fixed error parameter sufficiently small. Translate the survivor to zero. All resulting classes \(s_p\bmod p\) are nonzero. In \(0<|j|\le\delta y\) there remain only \(O(x/\log x)\) uncovered offsets. Cover them with distinct extra primes in \((x,Kx]\) by using the offset itself as the class, for fixed sufficiently large \(K\). Each offset has at most one such prime divisor since \(y<x^2\), so the extra primes can be chosen with nonzero classes. Fill every unused class with a unit. [Ford, Maynard and Tao, Theorem 2](https://arxiv.org/html/1511.04468#S3)
+
+To prescribe \(n\equiv5\bmod 6\), apply the cover to \(j=6k\) and require \(n\equiv6/s_p\bmod p\) at \(p>3\). A prime covering \(6k\) cannot divide 6. Thus every \(kn-1\) for \(0<|k|\le\delta y/6\) has a divisor at most \(Kx\). The negative offsets give the same property for \(kn+1\) with \(k>0\).
+
+We may also eliminate all \(q=N(1+n\beta)\) with \(0<N\beta\le x\). The residue of \(n\) is already fixed at every prime through \(x\). For a split prime \(p>3\), \(\mathcal O/p\mathcal O=\mathbf F_p\times\mathbf F_p\) and norm zero of \(1+n\beta\) occupies two intersecting lines in the coefficient plane, hence \(2p-1\) classes. Enclose the disk in a box of side \(O(\sqrt x)\). For a squarefree product \(d\) of split primes the number of forbidden classes is \(\prod_{p\mid d}(2p-1)\le2^{\omega(d)}d\). Summing the box discrepancies per class gives \(O(2^{\omega(d)}(\sqrt x+d))\). The main local product over split \(p\le z=x^{1/100}\) is \(\prod(1-1/p)^2\ll1/\log x\). The dimension-one upper-bound sieve therefore leaves \(O(x/\log x)\) vectors. For instance a sieve level \(z^4\) gives total divisor-weighted remainder \(O(x^{0.54+o(1)})\), uniformly in the classes of \(n\). Use \(O(x/\log x)\) separate split primes \(Kx<r\le K'x\) to remove the survivors. For one surviving \(\beta\), choose a prime ideal above its assigned \(r\) and set \(n\equiv-\beta^{-1}\bmod r\) in its residue field \(\mathbf F_r\). This is possible since \(r>N\beta\). Complete the unused primes up to \(K'x\) by units.
+
+The modulus for these simultaneous specifications has logarithm \(O(x)\). Linnik's theorem gives a prime representative \(n\) with \(\log n\ll x\), and \(n>K'x\) because its class is a unit at every smaller prime. All imposed divisors are proper for sufficiently large \(x\), including for the norm candidates, which are at least \((n-1)^2\). Thus \(q\gg n y\) for the inert primes, and \(q\gg n^2x\) for the split primes. Substituting \(x\gg\log n\) proves the stated subsequence bound by eventual monotonicity; the representatives tend to infinity. [Xylouris on Linnik's theorem](https://arxiv.org/abs/0906.2749)
