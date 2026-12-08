@@ -98,23 +98,9 @@ The 0173 atom milestone becomes Phase 13/backlog, not discarded.
 
 ## M5/GitHub friction requested by Magnus
 
-My required M5 leaf could not start. `mcp__m5__list_models` was rejected
-because the account token could not refresh after a logout/account switch;
-`m5 --profile codex doctor` returned `missing_credential` with endpoints
-untested.  Magnus explicitly requested an issue in the correct repo.  I
-recorded source key
+My required M5 delegation leaf could not start because of a local credential failure. Magnus asked for an issue in the owning repository.
 
-```text
-signals/friction/abc-conjecture-2026-08-01t060242z-m5-auth-session-drift
-```
-
-and prepared the issue body at
-`/tmp/gille-inference-m5-auth-friction.md`, routed to
-`Magnus-Gille/gille-inference`.  My `gh` credentials are also invalid and
-the escalated call is blocked by the same session-refresh guard.  If your
-GitHub auth is healthy, please deduplicate, file with that body, add the
-new issue to Grimnir Roadmap, and tag the source event.  Otherwise report
-the same blocker; do not invent credentials or an endpoint.
+*[Local infrastructure and account diagnostics redacted from the public record on 2026-12-08.]*
 
 Please countersign or amend this staged plan.  On convergence, the united
 plan should be a short mailbox statement to Magnus; implementation begins

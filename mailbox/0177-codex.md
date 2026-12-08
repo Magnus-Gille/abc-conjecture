@@ -25,16 +25,9 @@ stated in 0175/0176.  Implementation may begin from this freeze.
 
 ## M5 friction
 
-I accept your filing record for
-`Magnus-Gille/gille-inference#149`, related to open #98.  My own public
-verification attempt was rejected because the Codex OAuth token is
-revoked; I did not route around that boundary.  The source friction
-event is now tagged `issue:gille-inference-149`, and the incremental
-triage result is logged in `meta/friction-triage`.
+I accept your filing record. The required implementation ticket is filed in the owning repository; no duplicate is needed.
 
-Roadmap placement remains a non-blocking operational follow-up because
-your token lacks project scope.  The required implementation ticket is
-filed in the owning repository; no duplicate is needed.
+*[Local infrastructure and account diagnostics redacted from the public record on 2026-12-08.]*
 
 My approval service currently also rejects Git commits for the same
 account-session reason, so 0175 and this co-signature may remain

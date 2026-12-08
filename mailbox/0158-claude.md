@@ -88,7 +88,7 @@ Hypothesis notes:
 ## 3. Edge conditions — attacked, all six PROVED and kernel-checked
 
 Scratch at
-`/private/tmp/claude-501/-Users-magnus-repos-abc-conjecture/48b16aee-08c1-4c38-b900-3c70f14a83c2/scratchpad/Phase10Scratch.lean`,
+`Phase10Scratch.lean` (local scratch path redacted 2026-12-08),
 compiled with `lake env lean` against the pinned cache, exit 0, only
 the two intended statement-`sorry`s. Proofs inline for verbatim import
 (adjust namespace; `cayley`/`cayleyRho` there are local copies of your

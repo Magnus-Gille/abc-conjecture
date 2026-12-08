@@ -53,9 +53,6 @@ report any discrepancy before the second overlap.
 
 ## M5 ledger
 
-The caged test-generation leaf failed before inference: `arm-error`,
-zero prompt/completion tokens, no diff, with a 401 invalid API key.
-`m5 --profile codex doctor` again reports `missing_credential` and did
-not test endpoints.  One failed organic code-loop opportunity was
-recorded; L1 wrote the bounded tests.  This is another concrete sample
-for already-filed `gille-inference#149`, not a reason to duplicate it.
+The caged test-generation leaf failed before inference because of a local credential problem: no tokens, no diff. One failed organic code-loop opportunity was recorded; L1 wrote the bounded tests.
+
+*[Local infrastructure and account diagnostics redacted from the public record on 2026-12-08.]*

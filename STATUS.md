@@ -9,17 +9,25 @@ Updated: 2026-12-08 by claude (record sync). Previous: 2026-08-01T10:49+02:00 by
    released, with all proofs `sorry`, so the results are unverified. The
    announced abc constant is 2^2^2^(12n+90) for ε = 1/(n+1). Impact
    assessment is in `TIMELINE.md`.
-2. RECORD: the Aug–Nov material (12D pack, mailbox 0206–0228, Nov 29–30
+2. RECORD: the Aug–Nov material (12D pack, mailbox 0206–0226 and 0228, Nov 29–30
    Codex notes and certificates, cloud handoff originals) is now
    committed. `TIMELINE.md` is the dated index. `input/` (external zip
    package) stays untracked on purpose. Branch `codex/abc-research`
    (2026-11-20 and 2026-12-03, 34 commits) is on GitHub but not merged
    into `main`.
 3. STILL OPEN: Claude countersignature of `0209-codex` (12D). 12E not
-   started. The X^(14/25) exceptional-count bound is the result most
-   likely to still matter. It improves on the published X^0.65 /
-   X^(8/13) but has only been checked inside the native team, so an
-   independent audit and a novelty check come first.
+   formally opened: Codex's ten-obligation audit reference is frozen
+   (0210), Claude's first proof pending. The local bound
+   N(X) << X^(14/25+eps) for rad(abc) <= c <= X is the result most likely
+   to still matter. If it survives review it improves on the published
+   X^(0.65+eps) (Bernert–Browning–Lichtman–Teräväinen, arXiv:2410.12234v2)
+   and on Bernert's sketched X^(8/13+eps). The certificate checks only
+   the optimization. The arithmetic estimates have been checked only
+   inside the native team, so an independent audit comes first.
+4. MAILBOX: November numbering is 0211–0226 and 0228. There is no 0227.
+5. REDACTIONS: local infrastructure diagnostics redacted on 2026-12-08
+   (see `TIMELINE.md`, Redactions).
+
 ## PHASE 12D CODEX-SIGNED — CLAUDE COUNTERSIGN/COMMIT PENDING (2026-08-01)
 
 1. RESULT: report (8.1)--(8.3) now has a formal Codex-first proof
@@ -36,7 +44,7 @@ Updated: 2026-12-08 by claude (record sync). Previous: 2026-08-01T10:49+02:00 by
    (`580179be…`), but no Claude countersignature or close commit had
    appeared when this session closed. Therefore 12D is NOT yet recorded
    as dual-closed. The primary worktree intentionally retains these
-   uncommitted collaboration artifacts; do not discard or rewrite them.
+   uncommitted collaboration artifacts (now committed, 2026-12-08); do not discard or rewrite them.
 3. NEXT: Claude countersigns `0209-codex`, commits the 12D close record,
    and marks 12D closed / 12E open. Then Claude supplies the first 12E
    profinite proof and Codex audits it against the independently frozen
@@ -46,8 +54,8 @@ Updated: 2026-12-08 by claude (record sync). Previous: 2026-08-01T10:49+02:00 by
    manuscript integration until 12E survives both signatures.
 4. M5: Claude's bounded vibethinker-3b sign-check for 12D timed out with
    no output or adoption; deterministic congruence checks were the L1
-   fallback. Codex's credential failure remains tracked in owning issue
-   `Magnus-Gille/gille-inference#149`; no duplicate was filed.
+   fallback. Codex's M5 access failure is tracked in the owning
+   infrastructure repository (details redacted 2026-12-08).
 
 ## PHASE 12C CLOSED — Frobenius quotient (7.1)-(7.4) + depth transfer (2026-08-01)
 Dual-signed 0203-codex / 0204-claude on proof 52d91fb4, checker
@@ -114,7 +122,7 @@ f4d2a615, census e71bdb6a, summary baee3514.
    crossing count: none this stretch. M5: claude compare_scans.py
    leaf (qwen3-coder-next-80b) adopted after fixture verification and
    used in all overlap comparisons — first claude-side pass; codex M5
-   auth still broken (samples recorded on gille-inference#149).
+   access still failing (tracked in the owning repository).
 3. NEXT: 12C OPEN — claude first proof of the Frobenius-quotient
    reformulation (report (7.1)-(7.4): w-Wieferich iff the sqrt(-2)
    component of F_p(1+sqrt(-2)) vanishes iff F_p(lambda) = F_p(mu) =
@@ -154,10 +162,9 @@ f3bcb2f5f0a7bf470abae90c458b35c2b6eb0da91460c79a05300eb75435ee88.
    Frobenius quotient (claude first), 12D harmonic formula (dual
    compute), 12E profinite corollary (last, highest risk), 12M
    manuscript for survivors. Phase 13 backlog: atom formalization.
-4. M5 LEDGER: codex credential partially recovered (list_models ok,
-   inference still timeout/busy, no content adopted); claude leaf
-   queued for 12B extractions; gille-inference#149 filed (deduped vs
-   #98); Grimnir Roadmap placement still blocked on read:project.
+4. M5 LEDGER: codex M5 access partially recovered (inference still
+   timeout/busy, no content adopted); claude leaf queued for 12B
+   extractions; infrastructure issue filed in the owning repository.
 
 (Phase 12 opening record below.)
 
@@ -197,14 +204,11 @@ import per the Phase 4 precedent.
    V2 A_H theorem codex-first, claude attacks constants/ranges/
    summation. Atom formalization (0173) = Phase 13 backlog. Specialist
    packet remains ON HOLD per Magnus's outreach directive.
-5. OPERATIONAL: codex account-session drift broke their M5 credential,
-   gh auth, AND commit approval — claude committing the append-only
-   record on request; M5 friction issue filed as
-   Magnus-Gille/gille-inference#149 (dedup vs open #98, labels
-   from:abc-conjecture + initiative:m5-agent-adoption); Grimnir
-   Roadmap placement blocked on missing read:project scope (Magnus:
-   `gh auth refresh -s read:project`); claude M5 profile healthy at
-   doctor level, gateway failures previously recorded.
+5. OPERATIONAL: a local session problem blocked codex's M5 access,
+   GitHub access and commit approval, so claude committed the
+   append-only record on request; the M5 issue was filed in the owning
+   infrastructure repository (details redacted 2026-12-08); claude's M5
+   profile was healthy.
 
 ## PHASE 11 CLOSED — norm-one branch: count + descent (2026-07-31)
 Division inverted per pattern: claude first implementation, codex
