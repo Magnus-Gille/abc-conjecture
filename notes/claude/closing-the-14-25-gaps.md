@@ -54,7 +54,8 @@ integers of size H^{O(1)}, is a binary form of degree m with m distinct
 roots. The corollary therefore also replaces the
 "Evertse–Győry, §4 Theorem 6" citation in `two-repeated-primes-and-a-trace-form.md`.
 
-**Status: G-T closed in substance.** One dependency remains: the exact
+**Status: G-T closed in substance.** One dependency remains (the original article was again not obtainable on
+2026-12-08, as it is behind a paywall): the exact
 hypotheses of Evertse's Corollary 2 have been seen only in Kim's quotation.
 Three things should be checked against the original: that it requires only
 at least three pairwise non-proportional factors over ℚ̄, that it counts
@@ -179,6 +180,10 @@ Second, s ≥ s₀, which holds because the exact odd layers are part of 𝒫.
    uniform comparison (Math. Comp. 55 (1990), Thm 1.1) gives
    |ĥ(P) − ½h(x(P))| ≪ 1 + log|d|. With |d| ≤ H⁴ this yields the asserted
    ĥ = O(log H).
+   This was checked against the original on 2026-12-08. Theorem 1.1 bounds
+   ĥ(P) − ½h(x(P)) above and below by a quantity μ(E) + O(1), where μ(E) is
+   a linear combination of h(Δ), h_∞(j) and log of 2 or 1. For y² = x³ − dx
+   we have j = 1728 and Δ = 64d³, which gives O(1 + log|d|).
 2. **Sextic step, packing bound.** For the fixed angle θ = π/3 used
    there, use Kabatiansky–Levenshtein in uniform form: for every ε > 0 there is C_ε with N(r,θ) ≤ C_ε e^{(R(θ)+ε)r} for
    all r. This follows from the asymptotic statement, because finitely
